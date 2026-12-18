@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="dQfvW0-J3gf3g9Vd3xlueJUi4YdDvROWxrZ1tHtJ8Y4" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InvoiceLocal — Free Watermark-Free PDF Invoice, Quote & Receipt Generator</title>
+  <meta name="description" content="100% local-first bilingual (EN / 繁體中文) invoice, quote & receipt PDF generator. Zero login, zero watermarks, multi-currency (USD, TWD, EUR, GBP, JPY), auto-tax & instant print-to-PDF." />
+  <link rel="canonical" href="https://wei1212wei.github.io/invoicelocal/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="InvoiceLocal — Free Zero-Watermark PDF Invoice & Quote Generator" />
+  <meta property="og:description" content="Create clean PDF invoices, quotes, and receipts in seconds. 100% in-browser, zero signup, 5 currencies, EN / 繁體中文." />
+  <meta property="og:url" content="https://wei1212wei.github.io/invoicelocal/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"InvoiceLocal","applicationCategory":"BusinessApplication","operatingSystem":"Any","url":"https://wei1212wei.github.io/invoicelocal/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <style>
+    :root { --bg:#090d16; --panel:#111827; --border:#243047; --text:#f1f5f9; --muted:#94a3b8; --accent:#2563eb; --emerald:#10b981; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    .topbar { background:var(--panel); border-bottom:1px solid var(--border); padding:12px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+    .brand { font-weight:800; font-size:17px; display:flex; align-items:center; gap:8px; }
+    .btn { border:1px solid transparent; border-radius:8px; padding:8px 14px; font-weight:600; font-size:13px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:6px; }
+    .btn-primary { background:linear-gradient(135deg,#2563eb,#10b981); color:#fff; }
+    .btn-ghost { background:#1b2437; color:var(--text); border-color:var(--border); }
+    [hidden] { display:none !important; }
+    #rounding-note { color:#cbd5e1; font-size:12px; }
+    #amount-error { color:#fca5a5; font-size:13px; }
+    .layout { display:grid; grid-template-columns:380px 1fr; gap:20px; max-width:1280px; margin:20px auto; padding:0 16px 40px; }
+    @media (max-width:960px){ .layout { grid-template-columns:1fr; } }
+    .controls { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:12px; }
+    .controls h2 { margin:0; font-size:14px; color:#93c5fd; text-transform:uppercase; letter-spacing:.05em; }
+    .row2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+    label.f { display:flex; flex-direction:column; gap:4px; font-size:12px; color:var(--muted); }
+    input, select, textarea { background:#0a0f1c; border:1px solid var(--border); color:#fff; border-radius:7px; padding:7px 9px; font-size:13px; font-family:inherit; }
+    .item-ed { background:#0c1220; border:1px solid var(--border); border-radius:8px; padding:8px; display:grid; grid-template-columns:1fr 62px 84px 28px; gap:6px; align-items:center; }
+    .del-btn { background:#3b1d28; color:#fca5a5; border:none; border-radius:6px; height:30px; cursor:pointer; font-weight:700; }
+    .kit-banner { background:linear-gradient(135deg,rgba(37,99,235,.16),rgba(16,185,129,.12)); border:1px solid #2563eb; border-radius:10px; padding:12px; font-size:12.5px; color:#dbeafe; }
+
+    /* Printable Paper Sheet */
+    .paper-wrap { display:flex; justify-content:center; align-items:flex-start; }
+    .paper { width:100%; max-width:820px; background:#ffffff; color:#0f172a; border-radius:12px; padding:44px; box-shadow:0 20px 60px rgba(0,0,0,0.45); }
+    .inv-head { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; border-bottom:2px solid #e2e8f0; padding-bottom:20px; margin-bottom:24px; }
+    .inv-logo { max-height:56px; max-width:180px; object-fit:contain; margin-bottom:8px; display:none; }
+    .inv-doc-type { font-size:30px; font-weight:800; letter-spacing:.04em; color:#1e293b; text-transform:uppercase; text-align:right; }
+    .inv-meta { font-size:13px; color:#475569; text-align:right; margin-top:6px; line-height:1.6; }
+    .parties { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:28px; font-size:13.5px; }
+    .parties h4 { margin:0 0 6px; font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:#64748b; }
+    .parties pre { margin:0; font-family:inherit; white-space:pre-wrap; line-height:1.55; color:#1e293b; }
+    table.inv-table { width:100%; border-collapse:collapse; margin-bottom:24px; font-size:13.5px; }
+    table.inv-table th { background:#0f172a; color:#fff; padding:10px 12px; text-align:left; font-size:12px; }
+    table.inv-table th.num, table.inv-table td.num { text-align:right; }
+    table.inv-table td { padding:11px 12px; border-bottom:1px solid #e2e8f0; }
+    .totals { margin-left:auto; width:280px; font-size:14px; }
+    .tot-row { display:flex; justify-content:space-between; padding:6px 0; color:#334155; }
+    .tot-row.grand { border-top:2px solid #0f172a; margin-top:6px; padding-top:10px; font-size:18px; font-weight:800; color:#0f172a; }
+    .inv-notes { margin-top:32px; padding-top:16px; border-top:1px solid #e2e8f0; font-size:12.5px; color:#475569; white-space:pre-wrap; }
+
+    @media print {
+      body { background:#fff; }
+      .topbar, .controls { display:none !important; }
+      .layout { display:block; margin:0; padding:0; max-width:none; }
+      .paper { box-shadow:none; border-radius:0; max-width:none; padding:16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🧾 InvoiceLocal <span style="font-size:11px;color:#34d399;font-weight:600;">100% Local • Zero Watermark</span></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button id="btn-lang" class="btn btn-ghost" type="button">繁中</button>
+      <a id="cta-kit-top" href="https://weiwave3.gumroad.com/l/biakcp/LAUNCH25" target="_blank" rel="noopener" class="btn btn-ghost">Freelancer Kit — $14.25 (25% Off)</a>
+      <button id="btn-print" class="btn btn-primary" type="button">🖨️ Save / Print PDF</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="controls">
+      <h2 data-i18n="hDoc">Document Settings</h2>
+      <div class="row2">
+        <label class="f"><span data-i18n="lType">Type</span>
+          <select id="doc-type">
+            <option value="INVOICE">Invoice / 請款單</option>
+            <option value="QUOTE">Quote / 報價單</option>
+            <option value="RECEIPT">Receipt / 收據</option>
+          </select>
+        </label>
+        <label class="f"><span data-i18n="lCurr">Currency</span>
+          <select id="currency">
+            <option value="USD">USD ($)</option>
+            <option value="TWD">TWD (NT$)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="GBP">GBP (£)</option>
+            <option value="JPY">JPY (¥)</option>
+          </select>
+        </label>
+      </div>
+      <div class="row2">
+        <label class="f"><span data-i18n="lNum">Document #</span><input id="doc-num" type="text" value="INV-2026-001" /></label>
+        <label class="f"><span data-i18n="lDate">Issue Date</span><input id="doc-date" type="date" /></label>
+      </div>
+      <div class="row2">
+        <label class="f"><span data-i18n="lDue">Due Date</span><input id="doc-due" type="date" /></label>
+        <label class="f"><span data-i18n="lLogo">Logo (Optional)</span><input id="doc-logo" type="file" accept="image/*" /></label>
+      </div>
+
+      <h2 data-i18n="hParties">From &amp; Bill To</h2>
+      <label class="f"><span data-i18n="lFrom">From (Your Studio / Name)</span>
+        <textarea id="from-info" rows="3">Acme Indie Studio
+hello@yourstudio.dev
+Taipei, Taiwan</textarea>
+      </label>
+      <label class="f"><span data-i18n="lTo">Bill To (Client)</span>
+        <textarea id="to-info" rows="3">Client Company Inc.
+billing@client.com
+San Francisco, CA</textarea>
+      </label>
+
+      <h2 data-i18n="hItems">Line Items</h2>
+      <div id="items-box" style="display:flex;flex-direction:column;gap:6px;"></div>
+      <button id="btn-add-item" type="button" class="btn btn-ghost">+ Add Line Item</button>
+
+      <div class="row2">
+        <label class="f"><span data-i18n="lDisc">Discount (%)</span><input id="disc-pct" type="number" value="0" min="0" max="100" step="any" /></label>
+        <label class="f"><span data-i18n="lTax">Tax / VAT (%)</span><input id="tax-pct" type="number" value="5" min="0" max="100" step="any" /></label>
+      </div>
+      <small id="rounding-note"></small>
+      <strong id="amount-error" role="alert"></strong>
+      <label class="f"><span data-i18n="lNotes">Payment Terms / Bank Details</span>
+        <textarea id="notes" rows="3">Payment due within 7 business days via Bank Transfer or PayPal. Thank you for your business!</textarea>
+      </label>
+
+      <div class="kit-banner">
+        <strong>Need contracts, SOW &amp; tax tracker?</strong><br />
+        Get our complete <b>Freelancer Business-in-a-Box Kit ($19)</b>: Master Agreement, Scope-Creep SOW, Excel Tax Tracker &amp; 8 Client Email Scripts.<br />
+        <a id="cta-kit" href="https://weiwave3.gumroad.com/l/biakcp" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:8px;width:100%;">Download Freelancer Kit — $19 (Code: LAUNCH25 for 25% Off)</a>
+      </div>
+    </aside>
+
+    <section class="paper-wrap">
+      <article class="paper" id="invoice-paper">
+        <div class="inv-head">
+          <div>
+            <img id="pv-logo" class="inv-logo" alt="Logo" />
+            <div style="font-size:18px;font-weight:800;" id="pv-from-title">Acme Indie Studio</div>
+          </div>
+          <div>
+            <div class="inv-doc-type" id="pv-type">INVOICE</div>
+            <div class="inv-meta">
+              <div><strong id="lbl-pv-num">No.:</strong> <span id="pv-num">INV-2026-001</span></div>
+              <div><strong id="lbl-pv-date">Date:</strong> <span id="pv-date"></span></div>
+              <div><strong id="lbl-pv-due">Due:</strong> <span id="pv-due"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="parties">
+          <div><h4 id="lbl-pv-from">FROM</h4><pre id="pv-from"></pre></div>
+          <div><h4 id="lbl-pv-to">BILL TO</h4><pre id="pv-to"></pre></div>
+        </div>
+
+        <table class="inv-table">
+          <thead>
+            <tr>
+              <th id="th-desc">Description</th>
+              <th class="num" id="th-qty">Qty</th>
+              <th class="num" id="th-rate">Rate</th>
+              <th class="num" id="th-amt">Amount</th>
+            </tr>
+          </thead>
+          <tbody id="pv-items"></tbody>
+        </table>
+
+        <div class="totals">
+          <div class="tot-row"><span id="lbl-sub">Subtotal</span><span id="pv-sub">$0.00</span></div>
+          <div class="tot-row" id="row-disc"><span id="lbl-disc-pv">Discount</span><span id="pv-disc">-$0.00</span></div>
+          <div class="tot-row" id="row-tax"><span id="lbl-tax-pv">Tax</span><span id="pv-tax">$0.00</span></div>
+          <div class="tot-row grand"><span id="lbl-total">Total Due</span><span id="pv-total">$0.00</span></div>
+        </div>
+
+        <div class="inv-notes" id="pv-notes"></div>
+      </article>
+    </section>
+  </main>
+
+  <script type="module">
+/**
+ * Pure invoice calculation and currency formatting engine for InvoiceLocal.
+ */
+const CURRENCIES = {
+  USD: { symbol: "$", decimals: 2 },
+  TWD: { symbol: "NT$", decimals: 0 },
+  EUR: { symbol: "€", decimals: 2 },
+  GBP: { symbol: "£", decimals: 2 },
+  JPY: { symbol: "¥", decimals: 0 }
+};
+
+// Keep integer minor units through discount and tax. Decimal ratios avoid
+// treating e.g. 1.005 as just less than a half-cent during multiplication.
+function positive(value, max = Number.MAX_SAFE_INTEGER) {
+  const n = Number(value);
+  return Number.isFinite(n) ? Math.min(max, Math.max(0, n)) : 0;
+}
+
+function multiplyRounded(units, factor, divisor = 1n) {
+  const [mantissa, exp = "0"] = String(positive(factor)).split("e");
+  const [whole, frac = ""] = mantissa.split(".");
+  const power = Number(exp) - frac.length;
+  const numerator = units * BigInt(whole + frac) * (10n ** BigInt(Math.max(0, power)));
+  const denominator = divisor * (10n ** BigInt(Math.max(0, -power)));
+  return (numerator + denominator / 2n) / denominator;
+}
+
+function computeTotals(items = [], discountPct = 0, taxPct = 0, currency = "USD") {
+  const scale = 10 ** (CURRENCIES[currency] || CURRENCIES.USD).decimals;
+  const money = units => Number(units) / scale;
+  const lines = (Array.isArray(items) ? items : []).map(it => {
+    const qty = positive(it?.qty);
+    const rate = multiplyRounded(BigInt(scale), it?.rate);
+    return { qty, rate, amount: multiplyRounded(rate, qty) };
+  });
+  const subtotal = lines.reduce((sum, line) => sum + line.amount, 0n);
+  const discountAmount = multiplyRounded(subtotal, positive(discountPct, 100), 100n);
+  const taxable = subtotal - discountAmount;
+  const taxAmount = multiplyRounded(taxable, positive(taxPct, 100), 100n);
+  const total = taxable + taxAmount;
+  if (total > 1000000000000000n || subtotal > 1000000000000000n) {
+    throw new RangeError("Amount exceeds supported currency precision");
+  }
+  return {
+    lines: lines.map(r => ({ qty: r.qty, rate: money(r.rate), amount: money(r.amount) })),
+    subtotal: money(subtotal), discountAmount: money(discountAmount),
+    taxable: money(taxable), taxAmount: money(taxAmount), total: money(total)
+  };
+}
+
+function round2(n) {
+  return Number(multiplyRounded(100n, Math.abs(n))) / 100 * (n < 0 ? -1 : 1);
+}
+
+function formatMoney(amount, currencyCode = "USD") {
+  const cfg = CURRENCIES[currencyCode] || CURRENCIES.USD;
+  const val = Number(amount) || 0;
+  const formatted = val.toLocaleString("en-US", {
+    minimumFractionDigits: cfg.decimals,
+    maximumFractionDigits: cfg.decimals
+  });
+  return `${cfg.symbol}${formatted}`;
+}
+
+
+    const STORE_KEY = "invoicelocal_draft_v1";
+    let lang = (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+    let items = [
+      { desc: "Web Application Design & Development (Milestone 1)", qty: 1, rate: 1500 },
+      { desc: "QA Testing & Deployment Setup", qty: 2, rate: 150 }
+    ];
+
+    const L = {
+      en: { btn: "繁中", types: { INVOICE: "INVOICE", QUOTE: "QUOTE", RECEIPT: "RECEIPT" }, from: "FROM", to: "BILL TO", desc: "Description", qty: "Qty", rate: "Rate", amt: "Amount", sub: "Subtotal", disc: "Discount", tax: "Tax", total: "Total Due", print: "🖨️ Save / Print PDF" },
+      zh: { btn: "EN", types: { INVOICE: "請款單 INVOICE", QUOTE: "報價單 QUOTE", RECEIPT: "收據 RECEIPT" }, from: "開立單位（FROM）", to: "客戶抬頭（BILL TO）", desc: "項目說明", qty: "數量", rate: "單價", amt: "金額", sub: "小計", disc: "折扣", tax: "稅額", total: "應付總計", print: "🖨️ 儲存 / 列印 PDF" }
+    };
+
+    const localDate = date => [date.getFullYear(), String(date.getMonth()+1).padStart(2, "0"), String(date.getDate()).padStart(2, "0")].join("-");
+    const now = new Date();
+    const today = localDate(now);
+    now.setDate(now.getDate() + 7);
+    const dueDefault = localDate(now);
+    document.getElementById("doc-date").value = today;
+    document.getElementById("doc-due").value = dueDefault;
+
+    function esc(s) {
+      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderEditors() {
+      const box = document.getElementById("items-box");
+      box.innerHTML = items.map((it, i) => `
+        <div class="item-ed">
+          <input type="text" data-k="desc" data-i="${i}" value="${esc(it.desc)}" placeholder="Description" />
+          <input aria-label="Quantity ${i+1}" type="number" data-k="qty" data-i="${i}" value="${it.qty}" min="0" step="any" />
+          <input aria-label="Unit price ${i+1}" type="number" data-k="rate" data-i="${i}" value="${it.rate}" min="0" step="any" />
+          <button type="button" class="del-btn" data-del="${i}">×</button>
+        </div>`).join("");
+      box.querySelectorAll("input").forEach(inp => {
+        inp.oninput = () => {
+          const i = Number(inp.dataset.i);
+          items[i][inp.dataset.k] = inp.dataset.k === "desc" ? inp.value : Math.max(0, Number(inp.value) || 0);
+          renderPreview();
+        };
+      });
+      box.querySelectorAll("[data-del]").forEach(btn => {
+        btn.onclick = () => { items.splice(Number(btn.dataset.del), 1); renderEditors(); renderPreview(); };
+      });
+    }
+
+    function renderPreview() {
+      const d = L[lang];
+      const curr = document.getElementById("currency").value;
+      const docType = document.getElementById("doc-type").value;
+      const fromText = document.getElementById("from-info").value;
+      const discPct = Number(document.getElementById("disc-pct").value) || 0;
+      const taxPct = Number(document.getElementById("tax-pct").value) || 0;
+      document.getElementById("rounding-note").textContent = lang === "zh"
+        ? "單價、各列金額、折扣及稅額依幣別四捨五入。稅額按折後小計計算，請自行確認適用稅率。"
+        : "Unit prices, line totals, discounts and tax are rounded in the selected currency. Check the applicable rate on the discounted subtotal.";
+      let t;
+      const inputs = document.querySelectorAll('input[type="number"]');
+      if (Array.from(inputs).every(input => input.validity.valid)) {
+        try { t = computeTotals(items, discPct, taxPct, curr); }
+        catch (err) { if (!(err instanceof RangeError)) throw err; }
+      }
+      document.getElementById("btn-print").disabled = !t;
+      document.getElementById("amount-error").textContent = t ? "" : (lang === "zh"
+        ? "請檢查金額與數量，百分比須介於 0 至 100。"
+        : "Check amounts and quantities. Percentages must be between 0 and 100.");
+      document.getElementById("invoice-paper").hidden = !t;
+      if (!t) return;
+      document.getElementById("btn-lang").textContent = d.btn;
+      document.getElementById("btn-print").textContent = d.print;
+      document.getElementById("pv-type").textContent = d.types[docType] || docType;
+      document.getElementById("pv-from-title").textContent = (fromText.split("\n")[0] || "").trim();
+      document.getElementById("pv-from").textContent = fromText;
+      document.getElementById("pv-to").textContent = document.getElementById("to-info").value;
+      document.getElementById("pv-num").textContent = document.getElementById("doc-num").value;
+      document.getElementById("pv-date").textContent = document.getElementById("doc-date").value;
+      document.getElementById("pv-due").textContent = document.getElementById("doc-due").value;
+      document.getElementById("pv-notes").textContent = document.getElementById("notes").value;
+
+      document.getElementById("lbl-pv-from").textContent = d.from;
+      document.getElementById("lbl-pv-to").textContent = d.to;
+      document.getElementById("th-desc").textContent = d.desc;
+      document.getElementById("th-qty").textContent = d.qty;
+      document.getElementById("th-rate").textContent = d.rate;
+      document.getElementById("th-amt").textContent = d.amt;
+      document.getElementById("lbl-sub").textContent = d.sub;
+      document.getElementById("lbl-disc-pv").textContent = `${d.disc} (${discPct}%)`;
+      document.getElementById("lbl-tax-pv").textContent = `${d.tax} (${taxPct}%)`;
+      document.getElementById("lbl-total").textContent = d.total;
+
+      document.getElementById("pv-items").innerHTML = t.lines.map((line, i) => {
+        return `<tr><td>${esc(items[i].desc)}</td><td class="num">${line.qty}</td><td class="num">${formatMoney(line.rate, curr)}</td><td class="num">${formatMoney(line.amount, curr)}</td></tr>`;
+      }).join("");
+
+      document.getElementById("pv-sub").textContent = formatMoney(t.subtotal, curr);
+      document.getElementById("row-disc").style.display = discPct > 0 ? "flex" : "none";
+      document.getElementById("pv-disc").textContent = "-" + formatMoney(t.discountAmount, curr);
+      document.getElementById("row-tax").style.display = taxPct > 0 ? "flex" : "none";
+      document.getElementById("pv-tax").textContent = formatMoney(t.taxAmount, curr);
+      document.getElementById("pv-total").textContent = formatMoney(t.total, curr);
+
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({ from: fromText, curr }));
+      } catch {}
+    }
+
+    document.getElementById("btn-add-item").onclick = () => {
+      items.push({ desc: "Consulting / Service Item", qty: 1, rate: 200 });
+      renderEditors();
+      renderPreview();
+    };
+    document.getElementById("btn-lang").onclick = () => { lang = lang === "zh" ? "en" : "zh"; renderPreview(); };
+    document.getElementById("btn-print").onclick = () => window.print();
+    document.getElementById("doc-logo").onchange = (e) => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        const img = document.getElementById("pv-logo");
+        img.src = r.result;
+        img.style.display = "block";
+      };
+      r.readAsDataURL(f);
+    };
+
+    ["doc-type", "currency", "doc-num", "doc-date", "doc-due", "from-info", "to-info", "disc-pct", "tax-pct", "notes"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderPreview);
+      document.getElementById(id).addEventListener("change", renderPreview);
+    });
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (saved?.from) document.getElementById("from-info").value = saved.from;
+      if (saved?.curr) document.getElementById("currency").value = saved.curr;
+    } catch {}
+
+    renderEditors();
+    renderPreview();
+  </script>
+</body>
+</html>
