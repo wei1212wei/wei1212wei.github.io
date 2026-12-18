@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://wei1212wei.github.io/agents-md-generator/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://wei1212wei.github.io/chrome-mv3-manifest-checker/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
