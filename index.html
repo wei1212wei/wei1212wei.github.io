@@ -1,376 +1,307 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="NJHihOPoxhMgjlM20nKs-5L0byli69e051ekLOflWjM" />
-  <title>台灣上班族與自由接案者免費純本機工具箱｜證件防盜浮水印・勞務報酬單 PDF・年終扣繳與特休試算</title>
-  <meta name="description" content="完全免費、免註冊、資料絕不上傳伺服器的台灣實用工具箱：身分證影本本機防盜浮水印（去 EXIF）、勞務報酬單 A4 PDF 產生器、9A/9B/50 接案反推報價計算機、2027 年終獎金扣繳與離職特休折現計算機，以及台灣接案 Word／Excel 全套實戰包。" />
+  <title>LocalFirst Indie Studio — 11 Free Zero-Backend Dev &amp; Taiwan Freelancer Tools</title>
+  <meta name="description" content="11 free, 100% client-side browser tools with zero server uploads: Multi-Currency Invoice PDF, Chrome MV3 & Yellow Argon Checker, CWS Privacy Policy Generator, AI Bug Prompt Builder, AGENTS.md Generator, plus Taiwan ID Watermark, Labor Receipt PDF, and Freelance Tax Calculators." />
   <link rel="canonical" href="https://wei1212wei.github.io/" />
-  <meta property="og:title" content="台灣上班族與自由接案者免費工具箱（純本機・免註冊・0 上傳）" />
-  <meta property="og:description" content="一次收藏 5 款免費台灣實務工具：證件防盜浮水印、勞務報酬單 PDF、年終扣繳與離職特休試算、接案反推報價與雙語報價單。" />
+  <meta property="og:title" content="LocalFirst Indie Studio — 11 Free Zero-Backend Dev &amp; Freelancer Tools" />
+  <meta property="og:description" content="100% local in your browser, zero login, zero server uploads. Global developer & freelance utilities (EN) + Taiwan freelancer tools (繁體中文)." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wei1212wei.github.io/" />
   <style>
-    :root {
-      --bg: #0b1220;
-      --surface: #111c30;
-      --surface-2: #16243d;
-      --ink: #f8fafc;
-      --muted: #94a3b8;
-      --teal: #2dd4bf;
-      --amber: #fbbf24;
-      --border: #233554;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
-      background: radial-gradient(circle at top, #132c3d 0%, #0b1220 55%);
-      color: var(--ink);
-      line-height: 1.55;
-      min-height: 100vh;
-    }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 28px 16px 56px;
-    }
-    .profile {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-    .avatar {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #0f766e, #38bdf8);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 28px;
-      font-weight: 800;
-      margin-bottom: 10px;
-      box-shadow: 0 8px 24px rgba(15, 118, 110, 0.35);
-    }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 24px;
-      line-height: 1.3;
-    }
-    .sub {
-      margin: 0 auto 12px;
-      color: #cbd5e1;
-      font-size: 14.5px;
-      max-width: 540px;
-    }
-    .trust-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-    .pill {
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(45, 212, 191, 0.12);
-      border: 1px solid rgba(45, 212, 191, 0.3);
-      color: #99f6e4;
-    }
-    .section-title {
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      color: var(--teal);
-      margin: 22px 0 10px;
-      text-transform: uppercase;
-    }
-    .featured {
-      display: block;
-      text-decoration: none;
-      background: linear-gradient(135deg, #1e293b 0%, #134e4a 100%);
-      border: 2px solid var(--amber);
-      border-radius: 16px;
-      padding: 18px 18px;
-      color: #fff;
-      margin-bottom: 14px;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-    .featured:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(251, 191, 36, 0.2);
-    }
-    .feat-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 6px;
-    }
-    .tag-hot {
-      background: var(--amber);
-      color: #0f172a;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-    .price-tag {
-      font-size: 14px;
-      font-weight: 800;
-      color: #fde68a;
-    }
-    .featured h2 {
-      margin: 0 0 6px;
-      font-size: 18px;
-      color: #fff;
-    }
-    .featured p {
-      margin: 0 0 12px;
-      font-size: 13.5px;
-      color: #e2e8f0;
-    }
-    .feat-cta {
-      display: inline-block;
-      background: var(--amber);
-      color: #0f172a;
-      font-weight: 800;
-      font-size: 13.5px;
-      padding: 8px 14px;
-      border-radius: 9px;
-    }
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .item {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      text-decoration: none;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
-      color: var(--ink);
-      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
-    }
-    .item:hover {
-      border-color: var(--teal);
-      background: var(--surface-2);
-      transform: translateY(-1px);
-    }
-    .icon {
-      flex: 0 0 42px;
-      height: 42px;
-      border-radius: 11px;
-      background: rgba(45, 212, 191, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 21px;
-    }
-    .item-body { flex: 1; min-width: 0; }
-    .item-title {
-      font-size: 15.5px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .badge-new {
-      font-size: 11px;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: #dc2626;
-      color: #fff;
-    }
-    .badge-free {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.18);
-      color: #7dd3fc;
-    }
-    .item-desc {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-    .arrow { color: var(--muted); font-size: 18px; font-weight: 700; }
-    footer {
-      text-align: center;
-      margin-top: 32px;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    footer a { color: #5eead4; text-decoration: none; margin: 0 8px; }
+    :root { --bg:#0b1220; --surface:#111c30; --surface-2:#16243d; --ink:#f8fafc; --muted:#94a3b8; --teal:#2dd4bf; --amber:#fbbf24; --border:#233554; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft JhengHei","Noto Sans TC",sans-serif; background:radial-gradient(circle at top,#132c3d 0%,#0b1220 55%); color:var(--ink); line-height:1.55; min-height:100vh; }
+    .wrap { max-width:760px; margin:0 auto; padding:24px 16px 56px; }
+    .lang-bar { display:flex; justify-content:center; gap:8px; margin-bottom:20px; flex-wrap:wrap; }
+    .lang-btn { padding:8px 16px; border-radius:999px; border:1.5px solid var(--border); background:var(--surface); color:#cbd5e1; font-size:13.5px; font-weight:700; cursor:pointer; font-family:inherit; }
+    .lang-btn.active { background:#0f766e; border-color:var(--teal); color:#fff; }
+    .profile { text-align:center; margin-bottom:22px; }
+    .avatar { width:64px; height:64px; border-radius:50%; background:linear-gradient(135deg,#0f766e,#38bdf8); display:inline-flex; align-items:center; justify-content:center; font-size:24px; font-weight:900; margin-bottom:10px; box-shadow:0 8px 24px rgba(15,118,110,0.35); }
+    h1 { margin:0 0 6px; font-size:24px; line-height:1.3; }
+    .sub { margin:0 auto 12px; color:#cbd5e1; font-size:14.5px; max-width:580px; }
+    .trust-row { display:flex; justify-content:center; flex-wrap:wrap; gap:7px; }
+    .pill { font-size:12px; font-weight:600; padding:4px 10px; border-radius:999px; background:rgba(45,212,191,0.12); border:1px solid rgba(45,212,191,0.3); color:#99f6e4; }
+    .section-title { font-size:12.5px; font-weight:800; letter-spacing:0.06em; color:var(--teal); margin:22px 0 10px; text-transform:uppercase; }
+    .featured { display:block; text-decoration:none; background:linear-gradient(135deg,#1e293b 0%,#134e4a 100%); border:2px solid var(--amber); border-radius:16px; padding:18px; color:#fff; margin-bottom:14px; transition:transform 0.15s ease; }
+    .featured:hover { transform:translateY(-2px); }
+    .feat-top { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px; }
+    .tag-hot { background:var(--amber); color:#0f172a; font-size:12px; font-weight:800; padding:3px 9px; border-radius:999px; }
+    .price-tag { font-size:13.5px; font-weight:800; color:#fde68a; }
+    .featured h2 { margin:0 0 6px; font-size:18px; }
+    .featured p { margin:0 0 12px; font-size:13.5px; color:#e2e8f0; }
+    .feat-cta { display:inline-block; background:var(--amber); color:#0f172a; font-weight:800; font-size:13.5px; padding:8px 14px; border-radius:9px; }
+    .list { display:flex; flex-direction:column; gap:10px; }
+    .item { display:flex; align-items:center; gap:14px; text-decoration:none; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:13px 15px; color:var(--ink); transition:border-color 0.15s ease,transform 0.15s ease,background 0.15s ease; }
+    .item:hover { border-color:var(--teal); background:var(--surface-2); transform:translateY(-1px); }
+    .icon { flex:0 0 40px; height:40px; border-radius:11px; background:rgba(45,212,191,0.12); display:flex; align-items:center; justify-content:center; font-size:20px; }
+    .item-body { flex:1; min-width:0; }
+    .item-title { font-size:15px; font-weight:700; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .badge-new { font-size:11px; font-weight:800; padding:2px 7px; border-radius:999px; background:#dc2626; color:#fff; }
+    .badge-free { font-size:11px; font-weight:700; padding:2px 7px; border-radius:999px; background:rgba(56,189,248,0.18); color:#7dd3fc; }
+    .item-desc { font-size:13px; color:var(--muted); margin-top:2px; }
+    .arrow { color:var(--muted); font-size:18px; font-weight:700; }
+    .hidden { display:none; }
+    footer { text-align:center; margin-top:32px; font-size:12.5px; color:var(--muted); }
+    footer a { color:#5eead4; text-decoration:none; margin:0 8px; }
   </style>
 </head>
 <body>
   <main class="wrap">
-    <header class="profile">
-      <div class="avatar">TW</div>
-      <h1>台灣上班族 × 自由接案者免費工具箱</h1>
-      <p class="sub">全部純瀏覽器本機運作、免註冊、個資照片絕不上傳伺服器。歡迎加入書籤隨時打開用！</p>
-      <div class="trust-row">
-        <span class="pill">🔒 100% 本機計算 0 上傳</span>
-        <span class="pill">🆓 10 款免費純本機工具（繁中＋EN）</span>
-        <span class="pill">⚡ 開源透明・免裝 APP</span>
+    <nav class="lang-bar" aria-label="Language Switcher">
+      <button type="button" class="lang-btn active" id="btnEn">🌐 Global Dev &amp; Freelance Tools (EN)</button>
+      <button type="button" class="lang-btn" id="btnZh">🇹🇼 台灣職場與接案免費工具箱（繁中）</button>
+    </nav>
+
+    <!-- ENGLISH GLOBAL HUB -->
+    <section id="panelEn">
+      <header class="profile">
+        <div class="avatar">LF</div>
+        <h1>LocalFirst Indie Studio — Free Zero-Backend Tools</h1>
+        <p class="sub">11 open-source browser utilities and Chrome MV3 extensions that run 100% locally in your browser — zero sign-up, zero server uploads, zero subscriptions.</p>
+        <div class="trust-row">
+          <span class="pill">🔒 100% Client-Side (0 Uploads)</span>
+          <span class="pill">🆓 11 Free Web Tools + 2 CWS Extensions</span>
+          <span class="pill">⚡ MIT Open Source</span>
+        </div>
+      </header>
+
+      <div class="section-title">🚀 Featured Developer Boilerplate (25% Off Auto-Applied)</div>
+      <a class="featured" href="https://weiwave3.gumroad.com/l/zero-backend-kit/LAUNCH25" target="_blank" rel="noopener">
+        <div class="feat-top">
+          <span class="tag-hot">★ BEST VALUE · MIT LICENSE · NODE --TEST VERIFIED</span>
+          <span class="price-tag">$9 → $6.75 One-Time (Code LAUNCH25)</span>
+        </div>
+        <h2>Zero-Backend Indie Shipping Kit (2026): Chrome MV3 + Local-First Web</h2>
+        <p>17 tested files: minimal-permission Chrome MV3 starter, zero-backend Gumroad license verifier, CWS preflight CLI + 2026 Playbook, EXIF-oriented Canvas/PDF web starter, offline HTML bundler &amp; AGENTS.md / CLAUDE.md configs.</p>
+        <span class="feat-cta">Get Shipping Kit for $6.75 (Instant ZIP) →</span>
+      </a>
+
+      <div class="section-title">🌐 Free Global Developer &amp; Freelancer Web Tools</div>
+      <div class="list">
+        <a class="item" href="https://wei1212wei.github.io/freelance-invoice-pdf/">
+          <div class="icon">🧾</div>
+          <div class="item-body">
+            <div class="item-title">Multi-Currency Freelance Invoice &amp; Quote PDF Generator <span class="badge-new">NEW</span></div>
+            <div class="item-desc">USD, EUR, GBP, CAD, AUD, TWD &amp; JPY — zero-watermark A4/Letter PDF, auto tax/discount &amp; Net-15/30 due dates</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">
+          <div class="icon">🔍</div>
+          <div class="item-body">
+            <div class="item-title">Chrome Web Store MV3 &amp; "Yellow Argon" Manifest Checker <span class="badge-free">PH LIVE</span></div>
+            <div class="item-desc">Paste manifest.json locally to catch rejections, copy CWS Privacy Tab justifications &amp; auto-clean JSON</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/chrome-extension-privacy-generator/">
+          <div class="icon">📜</div>
+          <div class="item-body">
+            <div class="item-title">Chrome Web Store Privacy Policy (privacy.html) &amp; Disclosure Generator <span class="badge-new">NEW</span></div>
+            <div class="item-desc">1-click GitHub Pages privacy.html + copy-paste CWS Privacy Practices &amp; Limited Use answers</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/ai-bug-prompt-builder/">
+          <div class="icon">🐞</div>
+          <div class="item-body">
+            <div class="item-title">AI Coding Bug Report Prompt Builder (Local Secret Redactor) <span class="badge-free">FREE</span></div>
+            <div class="item-desc">Strips Bearer tokens, JWTs &amp; API keys locally and outputs strict root-cause XML prompts for Claude Code &amp; Cursor</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/agents-md-generator/">
+          <div class="icon">🤖</div>
+          <div class="item-body">
+            <div class="item-title">Instant AGENTS.md, CLAUDE.md &amp; .cursorrules Generator <span class="badge-free">FREE</span></div>
+            <div class="item-desc">Concise (&lt;35-line) stack-aware AI coding agent guardrails with 1-click Copy &amp; .md download</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
       </div>
-    </header>
 
-    <div class="section-title">🔥 免費工具（點開即用・免登入）</div>
-    <div class="list">
-      <a class="item" href="https://wei1212wei.github.io/tw-freelance-scripts/">
-        <div class="icon">💬</div>
-        <div class="item-body">
-          <div class="item-title">2026 台灣接案防殺價・防改稿・高情商催款 LINE 話術產生器 <span class="badge-new">HOT</span></div>
-          <div class="item-desc">6 大最常遇到難題 × 3 種語氣（溫和／專業／堅定），輸入金額一鍵複製貼到 LINE</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
+      <div class="section-title">🧩 Live Chrome Extensions &amp; Freebies</div>
+      <div class="list">
+        <a class="item" href="https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh" target="_blank" rel="noopener">
+          <div class="icon">📦</div>
+          <div class="item-body">
+            <div class="item-title">FixPacket (Chrome Web Store) <span class="badge-free">LIVE MV3</span></div>
+            <div class="item-desc">1-click screenshot + console errors + failed API payload packer for Claude Code &amp; Cursor</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
 
-      <a class="item" href="https://wei1212wei.github.io/tw-year-end-calc/">
-        <div class="icon">🧧</div>
-        <div class="item-body">
-          <div class="item-title">2027 台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機 <span class="badge-new">NEW</span></div>
-          <div class="item-desc">算清楚 88,501 預扣稅、4 倍投保額健保差額、未休特休換現金與最晚提離職日</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
+        <a class="item" href="https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod" target="_blank" rel="noopener">
+          <div class="icon">⚡</div>
+          <div class="item-body">
+            <div class="item-title">PromptSlash (Chrome Web Store) <span class="badge-free">LIVE MV3</span></div>
+            <div class="item-desc">Local-first /slash prompt launcher with variables for ChatGPT, Claude &amp; Gemini</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
 
-      <a class="item" href="https://wei1212wei.github.io/tw-id-watermark/">
-        <div class="icon">🛡️</div>
-        <div class="item-body">
-          <div class="item-title">2026 台灣身分證／證件影本本機防盜浮水印工具 <span class="badge-free">免費</span></div>
-          <div class="item-desc">租屋／報到／請款 8 大情境一鍵套用、自動清 EXIF GPS、正反面合圖與 A4 PDF</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
+        <a class="item" href="https://weiwave3.gumroad.com/l/dpxrvc" target="_blank" rel="noopener">
+          <div class="icon">🎁</div>
+          <div class="item-body">
+            <div class="item-title">2026 Indie Builder &amp; Freelancer Starter Pack <span class="badge-free">FREE $0+</span></div>
+            <div class="item-desc">Type $0 at checkout: Chrome MV3 preflight CLI + 20 AI slash prompts + freelance checklist</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
 
-      <a class="item" href="https://wei1212wei.github.io/tw-labor-receipt/">
-        <div class="icon">📄</div>
-        <div class="item-body">
-          <div class="item-title">2026 台灣勞務報酬單 A4 PDF 產生器 <span class="badge-free">免費</span></div>
-          <div class="item-desc">自動算 9A／9B／50 扣繳與 2.11% 二代健保、身分證本機加浮水印、無廣告匯出 PDF</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://wei1212wei.github.io/tw-freelance-calc/">
-        <div class="icon">🧮</div>
-        <div class="item-body">
-          <div class="item-title">2026 台灣接案實拿與反推報價計算機 <span class="badge-free">免費</span></div>
-          <div class="item-desc">輸入目標實拿自動反推應報價金額，支援職業工會免扣健保與時薪換算</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://famous-selkie-e25bf2.netlify.app/" target="_blank" rel="noopener">
-        <div class="icon">🧾</div>
-        <div class="item-body">
-          <div class="item-title">InvoiceLocal 免費無浮水印雙語報價單／請款單 <span class="badge-free">免費</span></div>
-          <div class="item-desc">支援新台幣 NT$ 與美元 USD，純本機產生專業 PDF 報價單與收據</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-    </div>
-
-    <div class="section-title">🌐 Free Global Developer Tools (EN · Zero-Backend)</div>
-    <div class="list">
-      <a class="item" href="https://wei1212wei.github.io/chrome-extension-privacy-generator/">
-        <div class="icon">📜</div>
-        <div class="item-body">
-          <div class="item-title">2026 Chrome Web Store Privacy Policy (privacy.html) &amp; Data Disclosure Generator <span class="badge-new">NEW</span></div>
-          <div class="item-desc">1-click downloadable privacy.html for GitHub Pages + copy-paste CWS Privacy Practices tab answers</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://wei1212wei.github.io/agents-md-generator/">
-        <div class="icon">🤖</div>
-        <div class="item-body">
-          <div class="item-title">2026 Instant AGENTS.md, CLAUDE.md &amp; .cursorrules Generator <span class="badge-new">NEW</span></div>
-          <div class="item-desc">Generate concise (&lt;35 lines) stack-aware AI coding rule files with 1-click Copy &amp; Download</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">
-        <div class="icon">🔍</div>
-        <div class="item-body">
-          <div class="item-title">Chrome Web Store MV3 &amp; "Yellow Argon" Manifest Checker <span class="badge-new">NEW</span></div>
-          <div class="item-desc">Paste manifest.json locally to catch rejections + auto-generate CWS Privacy Tab justifications</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://wei1212wei.github.io/ai-bug-prompt-builder/">
-        <div class="icon">🐞</div>
-        <div class="item-body">
-          <div class="item-title">AI Coding Bug Report Prompt Builder (Local Secret Redactor) <span class="badge-new">NEW</span></div>
-          <div class="item-desc">Auto-strip Bearer tokens, JWTs &amp; API keys locally and format root-cause prompts for Claude Code / Cursor</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-
-      <a class="item" href="https://weiwave3.gumroad.com/l/zero-backend-kit/LAUNCH25" target="_blank" rel="noopener">
-        <div class="icon">🚀</div>
-        <div class="item-body">
-          <div class="item-title">Zero-Backend Indie Shipping Kit (MV3 + Local-First Web Boilerplate) <span class="badge-free">$6.75 (25% Off)</span></div>
-          <div class="item-desc">Minimal-permission MV3 starter, Gumroad license verifier, CWS preflight CLI, offline bundler &amp; AGENTS.md</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-    </div>
-
-    <div class="section-title">💼 台灣接案族實戰模板包（買斷免月費）</div>
-    <a class="featured" href="https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25" target="_blank" rel="noopener">
-      <div class="feat-top">
-        <span class="tag-hot">★ 台灣接案必備・100% 繁中可編輯</span>
-        <span class="price-tag">原價 $9 → 自動 75 折只要 $6.75（約 NT$223）</span>
+        <a class="item" href="https://weiwave3.gumroad.com/l/biakcp/LAUNCH25" target="_blank" rel="noopener">
+          <div class="icon">💼</div>
+          <div class="item-body">
+            <div class="item-title">Freelancer Business-in-a-Box Kit (EN + 繁中) <span class="badge-free">$14.25 (25% Off)</span></div>
+            <div class="item-desc">MSA/SOW contracts, client negotiation &amp; chasing scripts, and tax/income spreadsheet</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
       </div>
-      <h2>2026 台灣接案請款與防踩雷全套 Word／Excel 實戰包</h2>
-      <p>內含 4 份可編輯 Word (.docx) 委任承攬合約＋窗口格式確認 SOW＋10 組防殺價／催款 LINE 話術＋自動公式 Excel (.xlsx) 扣繳反推表＋3 款免網路離線本機工具。</p>
-      <span class="feat-cta">點此直接套用 75 折領取（支援台灣信用卡／Apple Pay）→</span>
-    </a>
+    </section>
 
-    <div class="list">
-      <a class="item" href="https://weiwave3.gumroad.com/l/dpxrvc" target="_blank" rel="noopener">
-        <div class="icon">🎁</div>
-        <div class="item-body">
-          <div class="item-title">免費領取：台灣接案防踩雷 10 項檢查表＋獨立開發工具包 <span class="badge-free">$0+ 免費</span></div>
-          <div class="item-desc">輸入 $0 即可直接下載，零門檻先帶走防改稿／請款檢查表</div>
+    <!-- TRADITIONAL CHINESE TAIWAN HUB -->
+    <section id="panelZh" class="hidden">
+      <header class="profile">
+        <div class="avatar">TW</div>
+        <h1>台灣上班族 × 自由接案者免費工具箱</h1>
+        <p class="sub">全部純瀏覽器本機運作、免註冊、個資與證件照片絕不上傳伺服器。歡迎加入書籤隨時打開用！</p>
+        <div class="trust-row">
+          <span class="pill">🔒 100% 本機計算 0 上傳</span>
+          <span class="pill">🆓 11 款免費工具（繁中＋英文）</span>
+          <span class="pill">⚡ 開源透明・免裝 APP</span>
         </div>
-        <div class="arrow">→</div>
+      </header>
+
+      <div class="section-title">🔥 台灣熱門免費工具（點開即用・免登入）</div>
+      <div class="list">
+        <a class="item" href="https://wei1212wei.github.io/tw-freelance-scripts/">
+          <div class="icon">💬</div>
+          <div class="item-body">
+            <div class="item-title">2026 台灣接案防殺價・防改稿・高情商催款 LINE 話術產生器 <span class="badge-new">HOT</span></div>
+            <div class="item-desc">6 大最常遇到難題 × 3 種語氣（溫和／專業／堅定），輸入金額一鍵複製貼到 LINE</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/tw-labor-receipt/">
+          <div class="icon">📄</div>
+          <div class="item-body">
+            <div class="item-title">2026 台灣勞務報酬單 A4 PDF 產生器 <span class="badge-free">免費</span></div>
+            <div class="item-desc">自動算 9A／9B／50 扣繳與 2.11% 二代健保、身分證本機加浮水印、無廣告匯出 PDF</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/tw-id-watermark/">
+          <div class="icon">🛡️</div>
+          <div class="item-body">
+            <div class="item-title">2026 台灣身分證／證件影本本機防盜浮水印工具 (v1.1) <span class="badge-free">免費</span></div>
+            <div class="item-desc">EXIF 自動轉正＋輕量 JPG（&lt;500KB 不卡人資 2MB 限制）、8 大情境、正反面合圖與 A4 PDF</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/tw-year-end-calc/">
+          <div class="icon">🧧</div>
+          <div class="item-body">
+            <div class="item-title">2027 台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機 <span class="badge-free">免費</span></div>
+            <div class="item-desc">算清楚 88,501 預扣稅、4 倍投保額健保差額、未休特休換現金與最晚提離職日</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/tw-freelance-calc/">
+          <div class="icon">🧮</div>
+          <div class="item-body">
+            <div class="item-title">2026 台灣接案實拿與反推報價計算機 <span class="badge-free">免費</span></div>
+            <div class="item-desc">輸入目標實拿自動反推應報價金額，支援職業工會免扣健保與時薪換算</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="item" href="https://wei1212wei.github.io/freelance-invoice-pdf/">
+          <div class="icon">🧾</div>
+          <div class="item-body">
+            <div class="item-title">多幣別無浮水印 PDF 報價單／請款單產生器（NT$ / USD / EUR） <span class="badge-new">NEW</span></div>
+            <div class="item-desc">接海外或台灣客戶都適用，自動算折扣、營業稅與付款到期日，一鍵印出乾淨 PDF</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+      </div>
+
+      <div class="section-title">💼 台灣接案族實戰模板包（買斷免月費）</div>
+      <a class="featured" href="https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25" target="_blank" rel="noopener">
+        <div class="feat-top">
+          <span class="tag-hot">★ 台灣接案必備・100% 繁中 Word / Excel</span>
+          <span class="price-tag">原價 $9 → 自動 75 折只要 $6.75（約 NT$223）</span>
+        </div>
+        <h2>2026 台灣接案請款與防踩雷全套 Word／Excel 實戰包</h2>
+        <p>內含 4 份可編輯 Word (.docx) 委任承攬合約＋窗口格式確認 SOW＋10 組防殺價／催款 LINE 話術＋自動公式 Excel (.xlsx) 扣繳反推表＋3 款免網路離線本機工具。</p>
+        <span class="feat-cta">點此直接套用 75 折領取（支援台灣信用卡／Apple Pay）→</span>
       </a>
 
-      <a class="item" href="https://weiwave3.gumroad.com/" target="_blank" rel="noopener">
-        <div class="icon">🧩</div>
-        <div class="item-body">
-          <div class="item-title">瀏覽全部數位商品與 Chrome 擴充套件（FixPacket / PromptSlash）</div>
-          <div class="item-desc">Gumroad 官方商店全品項（結帳輸入 LAUNCH25 全面享 75 折）</div>
-        </div>
-        <div class="arrow">→</div>
-      </a>
-    </div>
+      <div class="list">
+        <a class="item" href="https://weiwave3.gumroad.com/l/dpxrvc" target="_blank" rel="noopener">
+          <div class="icon">🎁</div>
+          <div class="item-body">
+            <div class="item-title">免費領取：台灣接案防踩雷 10 項檢查表＋獨立開發工具包 <span class="badge-free">$0+ 免費</span></div>
+            <div class="item-desc">結帳輸入 $0 即可免費下載，先帶走防改稿／請款檢查表</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+      </div>
+    </section>
 
     <footer>
-      <div>© 2026 LocalFirst Indie Studio</div>
+      <div>© 2026 LocalFirst Indie Studio · 100% Client-Side, Zero Tracking</div>
       <div style="margin-top:6px;">
-        <a href="https://github.com/wei1212wei" target="_blank" rel="noopener">GitHub 開源</a>·
-        <a href="https://medium.com/@wei1212wei" target="_blank" rel="noopener">Medium 教學文章</a>·
+        <a href="https://weiwave3.gumroad.com/" target="_blank" rel="noopener">Gumroad Store</a>·
+        <a href="https://github.com/wei1212wei" target="_blank" rel="noopener">GitHub</a>·
+        <a href="https://medium.com/@wei1212wei" target="_blank" rel="noopener">Medium</a>·
         <a href="https://www.threads.com/@ace741212" target="_blank" rel="noopener">Threads</a>
       </div>
     </footer>
   </main>
+
+  <script>
+    (function () {
+      const btnEn = document.getElementById('btnEn');
+      const btnZh = document.getElementById('btnZh');
+      const panelEn = document.getElementById('panelEn');
+      const panelZh = document.getElementById('panelZh');
+
+      function setLang(lang) {
+        const isZh = lang === 'zh';
+        panelZh.classList.toggle('hidden', !isZh);
+        panelEn.classList.toggle('hidden', isZh);
+        btnZh.classList.toggle('active', isZh);
+        btnEn.classList.toggle('active', !isZh);
+        document.documentElement.lang = isZh ? 'zh-Hant-TW' : 'en';
+      }
+
+      btnEn.addEventListener('click', () => setLang('en'));
+      btnZh.addEventListener('click', () => setLang('zh'));
+
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('lang') || '').toLowerCase();
+      if (q === 'zh' || q === 'zh-tw') {
+        setLang('zh');
+      } else if (q === 'en') {
+        setLang('en');
+      } else {
+        const browserLang = (navigator.language || '').toLowerCase();
+        setLang(browserLang.startsWith('zh') ? 'zh' : 'en');
+      }
+    })();
+  </script>
 </body>
 </html>
