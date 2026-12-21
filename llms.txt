@@ -1,0 +1,32 @@
+# LocalFirst Indie Studio (wei1212wei)
+
+> 15 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+
+## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
+
+- [LLM Token Counter & API Cost Calculator (2026)](https://wei1212wei.github.io/llm-token-cost-calculator/): Estimate tokens across English, source code, and CJK, simulate up to 90% prompt caching savings, and compare Claude 4, GPT-4.1, Gemini 2.5, and DeepSeek V3 budgets.
+- [Instant AGENTS.md, CLAUDE.md & .cursorrules Generator](https://wei1212wei.github.io/agents-md-generator/): Generate concise (<35-line) stack-aware AI coding agent guardrails.
+- [AI Coding Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/): Strip Bearer tokens, JWTs, and API keys locally and output structured root-cause XML bug prompts.
+- [Chrome Web Store MV3 & Yellow Argon Manifest Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/): Audit manifest.json permissions locally and generate CWS Privacy Tab justifications.
+- [Chrome Web Store Privacy Policy (privacy.html) Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/): Generate ready-to-host privacy.html and Limited Use disclosures for Chrome extensions.
+
+## Global Freelancer Paperwork & Pricing Tools (Free, 100% Browser-Local)
+
+- [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/): Plain-English freelance services agreement builder with deposit, late fee, revision cap, change orders, kill fee, and IP-on-payment clauses (print to PDF).
+- [Multi-Currency Freelance Invoice & Quote PDF Generator](https://wei1212wei.github.io/freelance-invoice-pdf/): Zero-watermark A4/Letter invoice PDF generator supporting USD, EUR, GBP, CAD, AUD, TWD, and JPY.
+- [Freelance Hourly Rate & Quarterly Tax Calculator](https://wei1212wei.github.io/freelance-rate-calculator/): Calculate true billable hourly/day rate and Q1-Q4 tax reserves (US 1099, UK, EU, CA, AU) plus reverse flat-fee client offer audits.
+
+## Taiwan Freelancer & Workplace Tools (繁體中文・100% 本機免上傳)
+
+- [台灣接案正式報價單＆工作說明書 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/): 支援未稅、外加 5% 營業稅與含稅反推，內建訂金與防無限改稿條款，無浮水印匯出 A4 PDF 與 LINE 報價摘要。
+- [台灣勞務報酬單 A4 PDF 產生器](https://wei1212wei.github.io/tw-labor-receipt/): 自動計算 9A/9B/50 扣繳與 2.11% 二代健保補充保費、證件本機浮水印與無浮水印 PDF。
+- [台灣身分證／證件影本本機防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/): EXIF 自動轉正、輕量 <500KB JPG/PNG 與 A4 PDF 匯出。
+- [台灣接案實拿與反推報價計算機](https://wei1212wei.github.io/tw-freelance-calc/): 輸入目標實拿自動反推含扣繳與二代健保之應報價金額。
+- [台灣接案防殺價・防改稿・高情商催款 LINE 話術產生器](https://wei1212wei.github.io/tw-freelance-scripts/): 6 大接案情境 × 3 種語氣一鍵複製。
+- [台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/): 試算年終預扣稅、4 倍投保額健保差額與未休特休折現。
+
+## Chrome Web Store Extensions & Downloadable Toolkits
+
+- [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot, console error, and failed network request packer for AI coding agents.
+- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher for ChatGPT, Claude, and Gemini.
+- [Downloadable Editable Word/Excel Kits & Prompt Vaults](https://weiwave3.gumroad.com/): One-time downloadable templates and developer boilerplates (free $0+ starter pack available at https://weiwave3.gumroad.com/l/dpxrvc).
