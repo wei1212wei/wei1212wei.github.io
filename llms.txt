@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 16 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 17 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -19,6 +19,7 @@
 
 ## Taiwan Freelancer & Workplace Tools (繁體中文・100% 本機免上傳)
 
+- [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/): 拆算勞健保自付、自提 6% 節稅金額與勞基法第 24 條平日／休息日／國定假日加班費。
 - [台灣接案正式報價單＆工作說明書 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/): 支援未稅、外加 5% 營業稅與含稅反推，內建訂金與防無限改稿條款，無浮水印匯出 A4 PDF 與 LINE 報價摘要。
 - [台灣勞務報酬單 A4 PDF 產生器](https://wei1212wei.github.io/tw-labor-receipt/): 自動計算 9A/9B/50 扣繳與 2.11% 二代健保補充保費、證件本機浮水印與無浮水印 PDF。
 - [台灣身分證／證件影本本機防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/): EXIF 自動轉正、輕量 <500KB JPG/PNG 與 A4 PDF 匯出。
