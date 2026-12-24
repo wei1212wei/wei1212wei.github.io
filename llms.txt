@@ -1,9 +1,10 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 19 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 20 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
+- [MCP Tool JSON Schema Builder & Client Config Linter](https://wei1212wei.github.io/mcp-schema-builder/): Design strict Model Context Protocol inputSchema definitions, emit TypeScript Zod and Python FastMCP stubs, and lint mcp.json locally for Windows npx bugs, relative paths, and leaked secrets.
 - [LLM Token Counter & API Cost Calculator (2026)](https://wei1212wei.github.io/llm-token-cost-calculator/): Estimate tokens across English, source code, and CJK, simulate up to 90% prompt caching savings, and compare Claude 4, GPT-4.1, Gemini 2.5, and DeepSeek V3 budgets.
 - [Instant AGENTS.md, CLAUDE.md & .cursorrules Generator](https://wei1212wei.github.io/agents-md-generator/): Generate concise (<35-line) stack-aware AI coding agent guardrails.
 - [AI Coding Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/): Strip Bearer tokens, JWTs, and API keys locally and output structured root-cause XML bug prompts.
