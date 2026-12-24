@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 18 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 19 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -12,6 +12,7 @@
 
 ## Global Freelancer Paperwork & Pricing Tools (Free, 100% Browser-Local)
 
+- [Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calculator](https://wei1212wei.github.io/creator-fee-calculator/): Compare net payout per sale, effective fee %, annual MoR savings, and reverse target-net list prices for digital products and SaaS.
 - [2027 Job Offer & Total Compensation Comparator](https://wei1212wei.github.io/job-offer-comparator/): Compare Current Job vs two new offers by true net hourly rate after taxes, bonus, equity, commute hours, and commute costs (USD, TWD, EUR, GBP, CAD, AUD, JPY).
 - [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/): Plain-English freelance services agreement builder with deposit, late fee, revision cap, change orders, kill fee, and IP-on-payment clauses (print to PDF).
 - [Multi-Currency Freelance Invoice & Quote PDF Generator](https://wei1212wei.github.io/freelance-invoice-pdf/): Zero-watermark A4/Letter invoice PDF generator supporting USD, EUR, GBP, CAD, AUD, TWD, and JPY.
