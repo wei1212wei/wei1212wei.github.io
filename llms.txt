@@ -1,9 +1,10 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 25 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 26 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
+- [Agent SKILL.md, Cursor .mdc & Claude /command Studio + Linter](https://wei1212wei.github.io/ai-skill-builder/): Write coding agent workflows once and export .claude/skills/SKILL.md, Cursor .cursor/rules/*.mdc, and .claude/commands/*.md in 1 local ZIP, plus run a 10-rule trigger clarity & token-bloat audit.
 - [Log & Prompt Secret Redactor + Safe .env.example Generator](https://wei1212wei.github.io/env-secret-redactor/): Scrub Anthropic/OpenAI/Gemini/GitHub/AWS/Stripe keys, JWTs, Bearer headers, PEM keys & DB URLs in browser RAM with consistent placeholders, and sanitize .env into .env.example while catching NEXT_PUBLIC_/VITE_ secret leaks.
 - [Claude Code Hooks & Permissions Studio (.claude/settings.json Builder & Auditor)](https://wei1212wei.github.io/claude-hooks-builder/): Visually generate safe allow/ask/deny rules, PreToolUse bash & branch-aware main/master push guard scripts (exit code 2), PostToolUse formatters, 1-click .claude/ ZIP kits, and run a 13-rule local security audit on existing settings.json files.
 - [Repo2Prompt Local — Browser Codebase-to-XML Packer & Secret Redactor](https://wei1212wei.github.io/repo-to-prompt-local/): Select a local folder in your browser (zero uploads), auto-skip node_modules/.git/binaries, rank files by token weight, redact API keys & .env secrets, and export clean XML or Markdown prompts.
@@ -39,5 +40,5 @@
 ## Chrome Web Store Extensions & Downloadable Toolkits
 
 - [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot, console error, and failed network request packer for AI coding agents.
-- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher for ChatGPT, Claude, and Gemini.
+- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher with variables for ChatGPT, Claude, and Gemini.
 - [Downloadable Editable Word/Excel Kits & Prompt Vaults](https://weiwave3.gumroad.com/): One-time downloadable templates and developer boilerplates (free $0+ starter pack available at https://weiwave3.gumroad.com/l/dpxrvc).
