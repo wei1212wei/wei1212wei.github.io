@@ -13,6 +13,7 @@
 - [LLM Token Counter & API Cost Calculator (2026)](https://wei1212wei.github.io/llm-token-cost-calculator/): Estimate tokens across English, source code, and CJK, simulate up to 90% prompt caching savings, and compare Claude 4, GPT-4.1, Gemini 2.5, and DeepSeek V3 budgets.
 - [Instant AGENTS.md, CLAUDE.md & .cursorrules Generator](https://wei1212wei.github.io/agents-md-generator/): Generate concise (<35-line) stack-aware AI coding agent guardrails.
 - [AI Coding Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/): Strip Bearer tokens, JWTs, and API keys locally and output structured root-cause XML bug prompts.
+- [chrome-mv3-zero-backend-starter (MIT GitHub Starter Repo)](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter): Review-friendly Manifest V3 extension boilerplate (activeTab + storage, stateless service worker, CSP-clean popup), GitHub Pages privacy.html & zero-dep CWS preflight CLI linter.
 - [Chrome Web Store Asset & Icon Generator](https://wei1212wei.github.io/chrome-store-asset-generator/): Generate 16/32/48/128px PNG icons in a local ZIP + manifest.json snippet, and frame opaque 1280×800 screenshots & 440×280 / 1400×560 promo tiles with zero alpha-channel rejections.
 - [Chrome Web Store MV3 & Yellow Argon Manifest Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/): Audit manifest.json permissions locally and generate CWS Privacy Tab justifications.
 - [Chrome Web Store Privacy Policy (privacy.html) Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/): Generate ready-to-host privacy.html and Limited Use disclosures for Chrome extensions.
@@ -41,6 +42,6 @@
 
 ## Chrome Web Store Extensions & Downloadable Toolkits
 
-- [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot, console error, and failed network request packer for AI coding agents.
-- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher for ChatGPT, Claude, and Gemini.
+- [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot + console error + failed network request packer for AI coding agents.
+- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher with variables for ChatGPT, Claude, and Gemini.
 - [Downloadable Editable Word/Excel Kits & Prompt Vaults](https://weiwave3.gumroad.com/): One-time downloadable templates and developer boilerplates (free $0+ starter pack available at https://weiwave3.gumroad.com/l/dpxrvc).
