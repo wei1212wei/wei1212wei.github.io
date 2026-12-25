@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 23 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 24 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -16,6 +16,7 @@
 
 ## Global Freelancer Paperwork & Pricing Tools (Free, 100% Browser-Local)
 
+- [2026–2027 US 1099 & Self-Employment Tax Calculator](https://wei1212wei.github.io/freelance-1099-tax-calc/): Private browser-local estimator using official 2026 & 2027 IRS tax brackets, Schedule SE (15.3% with SS wage cap & W-2 side income), 50% SE adjustment, 20% QBI deduction, write-off tax savings, and 1-click IRS 1040-ES .ics calendar reminders.
 - [Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calculator](https://wei1212wei.github.io/creator-fee-calculator/): Compare net payout per sale, effective fee %, annual MoR savings, and reverse target-net list prices for digital products and SaaS.
 - [2027 Job Offer & Total Compensation Comparator](https://wei1212wei.github.io/job-offer-comparator/): Compare Current Job vs two new offers by true net hourly rate after taxes, bonus, equity, commute hours, and commute costs (USD, TWD, EUR, GBP, CAD, AUD, JPY).
 - [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/): Plain-English freelance services agreement builder with deposit, late fee, revision cap, change orders, kill fee, and IP-on-payment clauses (print to PDF).
