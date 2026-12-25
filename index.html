@@ -19,6 +19,9 @@
     .lang-bar { display:flex; justify-content:center; gap:8px; margin-bottom:20px; flex-wrap:wrap; }
     .lang-btn { padding:8px 16px; border-radius:999px; border:1.5px solid var(--border); background:var(--surface); color:#cbd5e1; font-size:13.5px; font-weight:700; cursor:pointer; font-family:inherit; }
     .lang-btn.active { background:#0f766e; border-color:var(--teal); color:#fff; }
+    .cat-bar { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 12px; }
+    .cat-btn { padding:6px 12px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:#cbd5e1; font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit; }
+    .cat-btn.active { background:#134e4a; border-color:var(--teal); color:#99f6e4; }
     .profile { text-align:center; margin-bottom:22px; }
     .avatar { width:64px; height:64px; border-radius:50%; background:linear-gradient(135deg,#0f766e,#38bdf8); display:inline-flex; align-items:center; justify-content:center; font-size:24px; font-weight:900; margin-bottom:10px; box-shadow:0 8px 24px rgba(15,118,110,0.35); }
     h1 { margin:0 0 6px; font-size:24px; line-height:1.3; }
@@ -102,8 +105,14 @@
       </div>
 
       <div class="section-title">🌐 Free Global Developer &amp; Freelancer Web Tools</div>
-      <div class="list">
-        <a class="item" href="https://wei1212wei.github.io/ai-skill-builder/">
+      <div class="cat-bar" id="enCatBar" role="tablist" aria-label="Filter tools by category">
+        <button type="button" class="cat-btn active" data-filter="all">All (17)</button>
+        <button type="button" class="cat-btn" data-filter="ai">🤖 AI Coding (8)</button>
+        <button type="button" class="cat-btn" data-filter="cws">🧩 Chrome MV3 (3)</button>
+        <button type="button" class="cat-btn" data-filter="freelance">💼 Freelance &amp; Career (6)</button>
+      </div>
+      <div class="list" id="enToolsList">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/ai-skill-builder/">
           <div class="icon">🧩</div>
           <div class="item-body">
             <div class="item-title">Agent SKILL.md, Cursor .mdc &amp; Claude /command Studio + Linter <span class="badge-new">NEW</span></div>
@@ -112,7 +121,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/env-secret-redactor/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/env-secret-redactor/">
           <div class="icon">🔐</div>
           <div class="item-body">
             <div class="item-title">Log &amp; Prompt Secret Redactor + Safe .env.example Generator <span class="badge-free">FREE</span></div>
@@ -121,7 +130,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/freelance-1099-tax-calc/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/freelance-1099-tax-calc/">
           <div class="icon">🧾</div>
           <div class="item-body">
             <div class="item-title">2026–2027 US 1099 &amp; Self-Employment Tax Calculator + .ics Deadlines <span class="badge-free">FREE</span></div>
@@ -130,16 +139,16 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/claude-hooks-builder/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/claude-hooks-builder/">
           <div class="icon">🛡️</div>
           <div class="item-body">
             <div class="item-title">Claude Code Hooks &amp; Permissions Studio (.claude/settings.json Builder &amp; Auditor) <span class="badge-free">FREE</span></div>
-            <div class="item-desc">Visually generate safe allow/ask/deny guardrails, PreToolUse guard-bash.sh ZIP kits &amp; audit settings.json locally</div>
+            <div class="item-desc">Visually generate safe allow/ask/deny guardrails, branch-aware guard-main-push.sh ZIP kits &amp; audit settings.json locally</div>
           </div>
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/chrome-store-asset-generator/">
+        <a class="item" data-cat="cws" href="https://wei1212wei.github.io/chrome-store-asset-generator/">
           <div class="icon">🖼️</div>
           <div class="item-body">
             <div class="item-title">Chrome Web Store Icon (16/32/48/128px ZIP) &amp; 1280×800 Promo Tile Generator <span class="badge-free">FREE</span></div>
@@ -148,7 +157,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/repo-to-prompt-local/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/repo-to-prompt-local/">
           <div class="icon">📦</div>
           <div class="item-body">
             <div class="item-title">Repo2Prompt Local — Browser Codebase-to-XML Packer &amp; Secret Redactor <span class="badge-free">FREE</span></div>
@@ -157,7 +166,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/mcp-schema-builder/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/mcp-schema-builder/">
           <div class="icon">🔌</div>
           <div class="item-body">
             <div class="item-title">MCP Tool JSON Schema Builder &amp; Client Config Linter <span class="badge-free">FREE</span></div>
@@ -166,7 +175,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/creator-fee-calculator/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/creator-fee-calculator/">
           <div class="icon">💳</div>
           <div class="item-body">
             <div class="item-title">Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calc <span class="badge-free">FREE</span></div>
@@ -175,7 +184,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/job-offer-comparator/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/job-offer-comparator/">
           <div class="icon">⚖️</div>
           <div class="item-body">
             <div class="item-title">2027 Job Offer &amp; Total Comp Comparator (Tax &amp; Commute) <span class="badge-free">FREE</span></div>
@@ -184,7 +193,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/freelance-contract-generator/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/freelance-contract-generator/">
           <div class="icon">📝</div>
           <div class="item-body">
             <div class="item-title">Freelance Contract Generator (Plain-English, Print to PDF) <span class="badge-free">FREE</span></div>
@@ -193,16 +202,16 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/llm-token-cost-calculator/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/llm-token-cost-calculator/">
           <div class="icon">🔢</div>
           <div class="item-body">
-            <div class="item-title">LLM Token Counter &amp; API Cost Calculator (2026 Models) <span class="badge-free">FREE</span></div>
+            <div class="item-title">LLM Token Counter &amp; API Cost Calculator (2026 Models) <span class="badge-free">PH LIVE</span></div>
             <div class="item-desc">Count tokens locally, simulate 90% prompt caching &amp; compare Claude 4, GPT-4.1, Gemini 2.5 &amp; DeepSeek V3 budgets</div>
           </div>
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/freelance-rate-calculator/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/freelance-rate-calculator/">
           <div class="icon">💰</div>
           <div class="item-body">
             <div class="item-title">Freelance Hourly Rate &amp; Quarterly Tax Calculator (2026) <span class="badge-free">FREE</span></div>
@@ -211,7 +220,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/freelance-invoice-pdf/">
+        <a class="item" data-cat="freelance" href="https://wei1212wei.github.io/freelance-invoice-pdf/">
           <div class="icon">🧾</div>
           <div class="item-body">
             <div class="item-title">Multi-Currency Freelance Invoice &amp; Quote PDF Generator <span class="badge-free">FREE</span></div>
@@ -220,7 +229,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">
+        <a class="item" data-cat="cws" href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">
           <div class="icon">🔍</div>
           <div class="item-body">
             <div class="item-title">Chrome Web Store MV3 &amp; "Yellow Argon" Manifest Checker <span class="badge-free">PH LIVE</span></div>
@@ -229,7 +238,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/chrome-extension-privacy-generator/">
+        <a class="item" data-cat="cws" href="https://wei1212wei.github.io/chrome-extension-privacy-generator/">
           <div class="icon">📜</div>
           <div class="item-body">
             <div class="item-title">Chrome Web Store Privacy Policy (privacy.html) &amp; Disclosure Generator <span class="badge-free">FREE</span></div>
@@ -238,7 +247,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/ai-bug-prompt-builder/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/ai-bug-prompt-builder/">
           <div class="icon">🐞</div>
           <div class="item-body">
             <div class="item-title">AI Coding Bug Report Prompt Builder (Local Secret Redactor) <span class="badge-free">FREE</span></div>
@@ -247,7 +256,7 @@
           <div class="arrow">→</div>
         </a>
 
-        <a class="item" href="https://wei1212wei.github.io/agents-md-generator/">
+        <a class="item" data-cat="ai" href="https://wei1212wei.github.io/agents-md-generator/">
           <div class="icon">🤖</div>
           <div class="item-body">
             <div class="item-title">Instant AGENTS.md, CLAUDE.md &amp; .cursorrules Generator <span class="badge-free">FREE</span></div>
@@ -257,8 +266,16 @@
         </a>
       </div>
 
-      <div class="section-title">🧩 Live Chrome Extensions &amp; Freebies</div>
+      <div class="section-title">🧩 Open-Source Starter Repo, Chrome Extensions &amp; Freebies</div>
       <div class="list">
+        <a class="item" href="https://github.com/wei1212wei/claude-code-guardrails-kit" target="_blank" rel="noopener">
+          <div class="icon">⭐</div>
+          <div class="item-body">
+            <div class="item-title">claude-code-guardrails-kit (MIT GitHub Starter Repo) <span class="badge-new">NEW</span></div>
+            <div class="item-desc">Drop-in .claude/settings.json, guard-bash.sh, guard-main-push.sh, PR security SKILL.md, Cursor .mdc &amp; lean AGENTS.md</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
         <a class="item" href="https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh" target="_blank" rel="noopener">
           <div class="icon">📦</div>
           <div class="item-body">
@@ -484,6 +501,19 @@
 
       btnEn.addEventListener('click', () => setLang('en'));
       btnZh.addEventListener('click', () => setLang('zh'));
+
+      const catBar = document.getElementById('enCatBar');
+      if (catBar) {
+        catBar.querySelectorAll('.cat-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const filter = btn.dataset.filter;
+            catBar.querySelectorAll('.cat-btn').forEach((b) => b.classList.toggle('active', b === btn));
+            document.querySelectorAll('#enToolsList .item[data-cat]').forEach((item) => {
+              item.classList.toggle('hidden', filter !== 'all' && item.dataset.cat !== filter);
+            });
+          });
+        });
+      }
 
       const params = new URLSearchParams(window.location.search);
       const q = (params.get('lang') || '').toLowerCase();
