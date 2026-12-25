@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 21 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 22 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -9,6 +9,7 @@
 - [LLM Token Counter & API Cost Calculator (2026)](https://wei1212wei.github.io/llm-token-cost-calculator/): Estimate tokens across English, source code, and CJK, simulate up to 90% prompt caching savings, and compare Claude 4, GPT-4.1, Gemini 2.5, and DeepSeek V3 budgets.
 - [Instant AGENTS.md, CLAUDE.md & .cursorrules Generator](https://wei1212wei.github.io/agents-md-generator/): Generate concise (<35-line) stack-aware AI coding agent guardrails.
 - [AI Coding Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/): Strip Bearer tokens, JWTs, and API keys locally and output structured root-cause XML bug prompts.
+- [Chrome Web Store Asset & Icon Generator](https://wei1212wei.github.io/chrome-store-asset-generator/): Generate 16/32/48/128px PNG icons in a local ZIP + manifest.json snippet, and frame opaque 1280×800 screenshots & 440×280 / 1400×560 promo tiles with zero alpha-channel rejections.
 - [Chrome Web Store MV3 & Yellow Argon Manifest Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/): Audit manifest.json permissions locally and generate CWS Privacy Tab justifications.
 - [Chrome Web Store Privacy Policy (privacy.html) Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/): Generate ready-to-host privacy.html and Limited Use disclosures for Chrome extensions.
 
