@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 26 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 27 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -28,6 +28,7 @@
 
 ## Taiwan Freelancer & Workplace Tools (繁體中文・100% 本機免上傳)
 
+- [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 省稅比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/): 依財政部公告 115 年度最新免稅額 10.1 萬、標扣 13.6 萬、薪資特扣 22.7 萬、基本生活費 22 萬與新級距，自動 PK 股利合併 8.5% 抵減退稅 vs 28% 分開計稅，並內建 18 萬房租排富與勞退自提節稅試算。
 - [2027 台灣新制資遣費、離職預告期＆非自願離職失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/): 依勞動部勞退新制公式算資遣費、勞基法第 16 條預告期／預告工資、2026/2027 就保上限（45,800／50,600）失業給付與提早就業獎助津貼，附一鍵離職與資遣權益確認範本。
 - [台灣租屋電費新制超收檢核＆18 萬租金特別扣除額省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/): 依台電平均電價檢核房東是否超收、產出禮貌對帳 LINE 話術，並試算 18 萬租金特別扣除額（含 20% 排富條款）。
 - [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/): 拆算勞健保自付、自提 6% 節稅金額與勞基法第 24 條平日／休息日／國定假日加班費。
