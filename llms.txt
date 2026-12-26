@@ -4,6 +4,7 @@
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
+- [git-agent-hooks (MIT Zero-Dep Native Git Guardrails)](https://github.com/wei1212wei/git-agent-hooks): Zero-dependency native Git pre-commit & pre-push guardrails (via core.hooksPath, zero Husky) blocking .env files, synthetic/live API keys, merge conflict markers, oversized binaries, and direct pushes to main/master across Claude Code, Cursor, Codex, and human terminals.
 - [ai-context-budget-cli (MIT Zero-Dep Repo Token & Secret Auditor)](https://github.com/wei1212wei/ai-context-budget-cli): Zero-dependency Node.js 18+ CLI auditing repo token weights, AGENTS.md/CLAUDE.md/SKILL.md/.mdc rule bloat, 2026 API input costs, and accidental secret leaks in terminal or CI.
 - [llm-prompt-eval-starter (MIT Zero-Dep Prompt Eval Runner)](https://github.com/wei1212wei/llm-prompt-eval-starter): Zero-dependency Node.js 18+ LLM prompt & agent regression eval runner with 7 deterministic graders (JSON schema, regex, token budget, secret-leak), offline mock mode, GitHub Actions CI & Markdown PR reports.
 - [mcp-server-minimal-starter (MIT Zero-Dep Node MCP Repo)](https://github.com/wei1212wei/mcp-server-minimal-starter): Pure Node.js 18+ JSON-RPC 2.0 stdio MCP server starter with zero runtime dependencies, redact_secrets & estimate_tokens tools, end-to-end stdio tests, and Claude/Cursor mcp.json examples.
