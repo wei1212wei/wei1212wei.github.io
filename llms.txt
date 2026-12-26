@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 28 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 29 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -10,6 +10,7 @@
 - [llm-prompt-eval-starter (MIT Zero-Dep Prompt Eval Runner)](https://github.com/wei1212wei/llm-prompt-eval-starter): Zero-dependency Node.js 18+ LLM prompt & agent regression eval runner with 7 deterministic graders (JSON schema, regex, token budget, secret-leak), offline mock mode, GitHub Actions CI & Markdown PR reports.
 - [mcp-server-minimal-starter (MIT Zero-Dep Node MCP Repo)](https://github.com/wei1212wei/mcp-server-minimal-starter): Pure Node.js 18+ JSON-RPC 2.0 stdio MCP server starter with zero runtime dependencies, redact_secrets & estimate_tokens tools, end-to-end stdio tests, and Claude/Cursor mcp.json examples.
 - [claude-code-guardrails-kit (MIT GitHub Starter Repo)](https://github.com/wei1212wei/claude-code-guardrails-kit): Ready-to-clone .claude/settings.json, guard-bash.sh, branch-aware guard-main-push.sh, pr-security-reviewer SKILL.md, Cursor .mdc, and lean 32-line AGENTS.md.
+- [AI SaaS Pricing, LLM Gross Margin & Power-User Cap Calculator](https://wei1212wei.github.io/ai-saas-pricing-calc/): 100% browser-local unit economics simulator modeling Claude/GPT-4.1/Gemini 2.5/DeepSeek V3 API COGS, prompt cache hit rates, Stripe/Paddle/Polar/Gumroad fees, negative-margin power-user whale detection, fair-use caps, break-even users, and 3:1 LTV:CAC.
 - [Agent SKILL.md, Cursor .mdc & Claude /command Studio + Linter](https://wei1212wei.github.io/ai-skill-builder/): Write coding agent workflows once and export .claude/skills/SKILL.md, Cursor .cursor/rules/*.mdc, and .claude/commands/*.md in 1 local ZIP, plus run a 10-rule trigger clarity & token-bloat audit.
 - [Log & Prompt Secret Redactor + Safe .env.example Generator](https://wei1212wei.github.io/env-secret-redactor/): Scrub Anthropic/OpenAI/Gemini/GitHub/AWS/Stripe keys, JWTs, Bearer headers, PEM keys & DB URLs in browser RAM with consistent placeholders, and sanitize .env into .env.example while catching NEXT_PUBLIC_/VITE_ secret leaks.
 - [Claude Code Hooks & Permissions Studio (.claude/settings.json Builder & Auditor)](https://wei1212wei.github.io/claude-hooks-builder/): Visually generate safe allow/ask/deny rules, PreToolUse bash & branch-aware main/master push guard scripts (exit code 2), PostToolUse formatters, 1-click .claude/ ZIP kits, and run a 13-rule local security audit on existing settings.json files.
@@ -27,7 +28,7 @@
 
 - [2026–2027 US 1099 & Self-Employment Tax Calculator](https://wei1212wei.github.io/freelance-1099-tax-calc/): Private browser-local estimator using official 2026 & 2027 IRS tax brackets, Schedule SE (15.3% with SS wage cap & W-2 side income), 50% SE adjustment, 20% QBI deduction, write-off tax savings, and 1-click IRS 1040-ES .ics calendar reminders.
 - [Gumroad vs. Lemon Squeezy vs. Paddle vs. Polar vs. Stripe Fee Calculator](https://wei1212wei.github.io/creator-fee-calculator/): Compare net payout per sale, effective fee %, annual MoR savings, and reverse target-net list prices for digital products and SaaS.
-- [2027 Job Offer & Total Compensation Comparator](https://wei1212wei.github.io/job-offer-comparator/): Compare Current Job vs two new offers by true net hourly rate after taxes, bonus, equity, commute hours, and commute costs (USD, TWD, EUR, GBP, CAD, AUD, JPY).
+- [2027 Job Offer & Total Compensation Comparator](https://wei1212wei.github.io/job-offer-comparator/): Compare Current Job vs two offers by true net hourly rate after taxes, bonus, equity, commute hours, and commute costs (USD, TWD, EUR, GBP, CAD, AUD, JPY).
 - [Freelance Contract Generator](https://wei1212wei.github.io/freelance-contract-generator/): Plain-English freelance services agreement builder with deposit, late fee, revision cap, change orders, kill fee, and IP-on-payment clauses (print to PDF).
 - [Multi-Currency Freelance Invoice & Quote PDF Generator](https://wei1212wei.github.io/freelance-invoice-pdf/): Zero-watermark A4/Letter invoice PDF generator supporting USD, EUR, GBP, CAD, AUD, TWD, and JPY.
 - [Freelance Hourly Rate & Quarterly Tax Calculator](https://wei1212wei.github.io/freelance-rate-calculator/): Calculate true billable hourly/day rate and Q1-Q4 tax reserves (US 1099, UK, EU, CA, AU) plus reverse flat-fee client offer audits.
@@ -44,7 +45,7 @@
 - [台灣身分證／證件影本本機防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/): EXIF 自動轉正、輕量 <500KB JPG/PNG 與 A4 PDF 匯出。
 - [台灣接案實拿與反推報價計算機](https://wei1212wei.github.io/tw-freelance-calc/): 輸入目標實拿自動反推含扣繳與二代健保之應報價金額。
 - [台灣接案防殺價・防改稿・高情商催款 LINE 話術產生器](https://wei1212wei.github.io/tw-freelance-scripts/): 6 大接案情境 × 3 種語氣一鍵複製。
-- [台灣年終獎金扣繳 5%＋二代健保＋離職特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/): 試算年終預扣稅、4 倍投保額健保差額與未休特休換現。
+- [台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/): 試算年終預扣稅、4 倍投保額健保差額與未休特休折現。
 
 ## Chrome Web Store Extensions & Downloadable Toolkits
 
