@@ -4,7 +4,8 @@
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
-- [mcp-ci-inspector (MIT Zero-Dep Stdio MCP Server CI Auditor)](https://github.com/wei1212wei/mcp-ci-inspector): Zero-dependency Node.js 18+ CLI & GitHub Action that spawns any stdio MCP server (Node, Python FastMCP, Go, Rust) and audits clean stdout JSON-RPC framing, initialize handshake, tools/list JSON schemas, unknown-tool error handling, live smoke call latency, and secret leaks.
+- [llm-structured-output-starter (MIT Zero-Dep LLM JSON Repair & Strict Validator)](https://github.com/wei1212wei/llm-structured-output-starter): Zero-dependency Node.js 18+ LLM structured JSON extractor, OpenAI-strict schema validator, and automatic surgical retry-with-repair loop for OpenAI, Anthropic, and Gemini.
+- [mcp-ci-inspector (MIT Zero-Dep Stdio MCP Server CI Auditor v1.1.0)](https://github.com/wei1212wei/mcp-ci-inspector): Zero-dependency Node.js 18+ CLI & GitHub Action that spawns any stdio MCP server (Node, Python FastMCP, Go, Rust) and audits clean stdout JSON-RPC framing (including third-party DeprecationWarning leaks + drop-in guard-stdout.mjs shim), initialize handshake, tools/list JSON schemas, unknown-tool error handling, live smoke call latency, and secret leaks.
 - [git-agent-hooks (MIT Zero-Dep Native Git Guardrails)](https://github.com/wei1212wei/git-agent-hooks): Zero-dependency native Git pre-commit & pre-push guardrails (via core.hooksPath, zero Husky) blocking .env files, synthetic/live API keys, merge conflict markers, oversized binaries, and direct pushes to main/master across Claude Code, Cursor, Codex, and human terminals.
 - [ai-context-budget-cli (MIT Zero-Dep Repo Token & Secret Auditor)](https://github.com/wei1212wei/ai-context-budget-cli): Zero-dependency Node.js 18+ CLI auditing repo token weights, AGENTS.md/CLAUDE.md/SKILL.md/.mdc rule bloat, 2026 API input costs, and accidental secret leaks in terminal or CI.
 - [llm-prompt-eval-starter (MIT Zero-Dep Prompt Eval Runner)](https://github.com/wei1212wei/llm-prompt-eval-starter): Zero-dependency Node.js 18+ LLM prompt & agent regression eval runner with 7 deterministic graders (JSON schema, regex, token budget, secret-leak), offline mock mode, GitHub Actions CI & Markdown PR reports.
@@ -22,7 +23,7 @@
 - [AI Coding Bug Report Prompt Builder](https://wei1212wei.github.io/ai-bug-prompt-builder/): Strip Bearer tokens, JWTs, and API keys locally and output structured root-cause XML bug prompts.
 - [chrome-mv3-zero-backend-starter (MIT GitHub Starter Repo)](https://github.com/wei1212wei/chrome-mv3-zero-backend-starter): Review-friendly Manifest V3 extension boilerplate (activeTab + storage, stateless service worker, CSP-clean popup), GitHub Pages privacy.html & zero-dep CWS preflight CLI linter.
 - [Chrome Web Store Asset & Icon Generator](https://wei1212wei.github.io/chrome-store-asset-generator/): Generate 16/32/48/128px PNG icons in a local ZIP + manifest.json snippet, and frame opaque 1280×800 screenshots & 440×280 / 1400×560 promo tiles with zero alpha-channel rejections.
-- [Chrome Web Store MV3 & Yellow Argon Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/): Audit manifest.json permissions locally and generate CWS Privacy Tab justifications.
+- [Chrome Web Store MV3 & Yellow Argon Manifest Checker](https://wei1212wei.github.io/chrome-mv3-manifest-checker/): Audit manifest.json permissions locally and generate CWS Privacy Tab justifications.
 - [Chrome Web Store Privacy Policy (privacy.html) Generator](https://wei1212wei.github.io/chrome-extension-privacy-generator/): Generate ready-to-host privacy.html and Limited Use disclosures for Chrome extensions.
 
 ## Global Freelancer Paperwork & Pricing Tools (Free, 100% Browser-Local)
@@ -37,7 +38,7 @@
 ## Taiwan Freelancer & Workplace Tools (繁體中文・100% 本機免上傳)
 
 - [2027 台灣 ETF 配息「二代健保 2.11% 避稅張數」＆ 54C 實領計算機](https://wei1212wei.github.io/tw-etf-dividend-calc/): 依衛福部健保署現行單次 54C 股利所得達 NT$20,000 課徵 2.11% 補充保費規定，精算排除收益平準金與資本利得後的安全免扣張數上限、懸崖扣費警示、3 檔拆單月月配省費模擬與 8.5% 股利抵減額。
-- [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 省稅比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/): 依財政部公告 115 年度最新免稅額 10.1 萬、標扣 13.6 萬、薪資特扣 22.7 萬與新級距，自動 PK 股利合併 8.5% 抵減退稅 vs 28% 分開計稅，並內建 18 萬房租排富與勞退自提節稅試算。
+- [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 省稅比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/): 依財政部公告 115 年度最新免稅額 10.1 萬、標扣 13.6 萬、薪資特扣 22.7 萬、基本生活費 22 萬與新級距，自動 PK 股利合併 8.5% 抵減退稅 vs 28% 分開計稅，並內建 18 萬房租排富與勞退自提節稅試算。
 - [2027 台灣新制資遣費、離職預告期＆非自願離職失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/): 依勞動部勞退新制公式算資遣費、勞基法第 16 條預告期／預告工資、2026/2027 就保上限（45,800／50,600）失業給付與提早就業獎助津貼，附一鍵離職與資遣權益確認範本。
 - [台灣租屋電費新制超收檢核＆18 萬租金特別扣除額省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/): 依台電平均電價檢核房東是否超收、產出禮貌對帳 LINE 話術，並試算 18 萬租金特別扣除額（含 20% 排富條款）。
 - [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/): 拆算勞健保自付、自提 6% 節稅金額與勞基法第 24 條平日／休息日／國定假日加班費。
@@ -50,6 +51,6 @@
 
 ## Chrome Web Store Extensions & Downloadable Toolkits
 
-- [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot + console error + failed network request packer for AI coding agents.
+- [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot, console error, and failed network request packer for AI coding agents.
 - [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher for ChatGPT, Claude, and Gemini.
 - [Downloadable Editable Word/Excel Kits & Prompt Vaults](https://weiwave3.gumroad.com/): One-time downloadable templates and developer boilerplates (free $0+ starter pack available at https://weiwave3.gumroad.com/l/dpxrvc).
