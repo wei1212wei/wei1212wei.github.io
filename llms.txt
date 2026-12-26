@@ -1,6 +1,6 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 27 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 28 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
@@ -34,6 +34,7 @@
 
 ## Taiwan Freelancer & Workplace Tools (繁體中文・100% 本機免上傳)
 
+- [2027 台灣 ETF 配息「二代健保 2.11% 避稅張數」＆ 54C 實領計算機](https://wei1212wei.github.io/tw-etf-dividend-calc/): 依衛福部健保署現行單次 54C 股利所得達 NT$20,000 課徵 2.11% 補充保費規定，精算排除收益平準金與資本利得後的安全免扣張數上限、懸崖扣費警示、3 檔拆單月月配省費模擬與 8.5% 股利抵減額。
 - [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 省稅比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/): 依財政部公告 115 年度最新免稅額 10.1 萬、標扣 13.6 萬、薪資特扣 22.7 萬、基本生活費 22 萬與新級距，自動 PK 股利合併 8.5% 抵減退稅 vs 28% 分開計稅，並內建 18 萬房租排富與勞退自提節稅試算。
 - [2027 台灣新制資遣費、離職預告期＆非自願離職失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/): 依勞動部勞退新制公式算資遣費、勞基法第 16 條預告期／預告工資、2026/2027 就保上限（45,800／50,600）失業給付與提早就業獎助津貼，附一鍵離職與資遣權益確認範本。
 - [台灣租屋電費新制超收檢核＆18 萬租金特別扣除額省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/): 依台電平均電價檢核房東是否超收、產出禮貌對帳 LINE 話術，並試算 18 萬租金特別扣除額（含 20% 排富條款）。
@@ -43,10 +44,10 @@
 - [台灣身分證／證件影本本機防盜浮水印工具](https://wei1212wei.github.io/tw-id-watermark/): EXIF 自動轉正、輕量 <500KB JPG/PNG 與 A4 PDF 匯出。
 - [台灣接案實拿與反推報價計算機](https://wei1212wei.github.io/tw-freelance-calc/): 輸入目標實拿自動反推含扣繳與二代健保之應報價金額。
 - [台灣接案防殺價・防改稿・高情商催款 LINE 話術產生器](https://wei1212wei.github.io/tw-freelance-scripts/): 6 大接案情境 × 3 種語氣一鍵複製。
-- [台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/): 試算年終預扣稅、4 倍投保額健保差額與未休特休折現。
+- [台灣年終獎金扣繳 5%＋二代健保＋離職特休折現計算機](https://wei1212wei.github.io/tw-year-end-calc/): 試算年終預扣稅、4 倍投保額健保差額與未休特休換現。
 
 ## Chrome Web Store Extensions & Downloadable Toolkits
 
 - [FixPacket (Chrome Web Store)](https://chromewebstore.google.com/detail/aeoneefmlabomggfjonapljhbljdmcfh): 1-click screenshot, console error, and failed network request packer for AI coding agents.
-- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher for ChatGPT, Claude, and Gemini.
+- [PromptSlash (Chrome Web Store)](https://chromewebstore.google.com/detail/jclkpgodcmhoadkmnmceokpgiacocmod): Local-first /slash prompt launcher with variables for ChatGPT, Claude, and Gemini.
 - [Downloadable Editable Word/Excel Kits & Prompt Vaults](https://weiwave3.gumroad.com/): One-time downloadable templates and developer boilerplates (free $0+ starter pack available at https://weiwave3.gumroad.com/l/dpxrvc).
