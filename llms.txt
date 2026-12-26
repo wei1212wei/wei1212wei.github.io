@@ -4,6 +4,7 @@
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
 
+- [agent-config-doctor (MIT Zero-Dep All-in-One AI Coding Config Auditor)](https://github.com/wei1212wei/agent-config-doctor): Single-command zero-dependency Node.js 18+ CLI & GitHub Action auditing .claude/settings.json, .mcp.json/.cursor/mcp.json, AGENTS.md/CLAUDE.md token bloat, SKILL.md/.mdc rules, and .env/.gitignore hygiene with Grade A-F Markdown PR reports.
 - [llm-rate-limit-guard (MIT Zero-Dep AI SaaS Cost & Whale Protection Middleware)](https://github.com/wei1212wei/llm-rate-limit-guard): Zero-dependency Node.js 18+ per-user monthly LLM dollar/call budget limiter, automatic 80% soft-threshold downgrade to mini/Flash models, sliding-window RPM burst limiter, and local JSON file persistence.
 - [llm-structured-output-starter (MIT Zero-Dep LLM JSON Repair & Strict Validator)](https://github.com/wei1212wei/llm-structured-output-starter): Zero-dependency Node.js 18+ LLM structured JSON extractor, OpenAI-strict schema validator, and automatic surgical retry-with-repair loop for OpenAI, Anthropic, and Gemini.
 - [mcp-ci-inspector (MIT Zero-Dep Stdio MCP Server CI Auditor v1.1.0)](https://github.com/wei1212wei/mcp-ci-inspector): Zero-dependency Node.js 18+ CLI & GitHub Action that spawns any stdio MCP server (Node, Python FastMCP, Go, Rust) and audits clean stdout JSON-RPC framing (including third-party DeprecationWarning leaks + drop-in guard-stdout.mjs shim), initialize handshake, tools/list JSON schemas, unknown-tool error handling, live smoke call latency, and secret leaks.
@@ -40,7 +41,7 @@
 
 - [2027 台灣 ETF 配息「二代健保 2.11% 避稅張數」＆ 54C 實領計算機](https://wei1212wei.github.io/tw-etf-dividend-calc/): 依衛福部健保署現行單次 54C 股利所得達 NT$20,000 課徵 2.11% 補充保費規定，精算排除收益平準金與資本利得後的安全免扣張數上限、懸崖扣費警示、3 檔拆單月月配省費模擬與 8.5% 股利抵減額。
 - [2027 台灣綜所稅（115 年度新制）＆ETF 股利 8.5%／28% 省稅比較計算機](https://wei1212wei.github.io/tw-income-tax-calc/): 依財政部公告 115 年度最新免稅額 10.1 萬、標扣 13.6 萬、薪資特扣 22.7 萬、基本生活費 22 萬與新級距，自動 PK 股利合併 8.5% 抵減退稅 vs 28% 分開計稅，並內建 18 萬房租排富與勞退自提節稅試算。
-- [2027 台灣新制資遣費、離職預告期＆非自願離職失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/): 依勞動部勞退新制公式算資遣費、勞基法第 16 條預告期／預告工資、2026/2027 就保上限（45,800／50,600）失業給付與提早就業獎助津貼＋一鍵離職與資遣權益確認範本。
+- [2027 台灣新制資遣費、離職預告期＆非自願離職失業給付計算機](https://wei1212wei.github.io/tw-severance-calc/): 依勞動部勞退新制公式算資遣費、勞基法第 16 條預告期／預告工資、2026/2027 就保上限（45,800／50,600）失業給付與提早就業獎助津貼，附一鍵離職與資遣權益確認範本。
 - [台灣租屋電費新制超收檢核＆18 萬租金特別扣除額省稅計算機](https://wei1212wei.github.io/tw-rent-electricity-calc/): 依台電平均電價檢核房東是否超收、產出禮貌對帳 LINE 話術，並試算 18 萬租金特別扣除額（含 20% 排富條款）。
 - [台灣每月實領薪資、勞退自提 6% 節稅＆加班費計算機](https://wei1212wei.github.io/tw-salary-calc/): 拆算勞健保自付、自提 6% 節稅金額與勞基法第 24 條平日／休息日／國定假日加班費。
 - [台灣接案正式報價單＆工作說明書 A4 PDF 產生器](https://wei1212wei.github.io/tw-quote-generator/): 支援未稅、外加 5% 營業稅與含稅反推，內建訂金與防無限改稿條款，無浮水印匯出 A4 PDF 與 LINE 報價摘要。
