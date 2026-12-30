@@ -4,13 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="NJHihOPoxhMgjlM20nKs-5L0byli69e051ekLOflWjM" />
-  <title>LocalFirst Indie Studio — 30 Free Zero-Backend Dev &amp; Freelancer Tools</title>
-  <meta name="description" content="30 free, 100% client-side browser tools with zero server uploads: AI Structured Outputs JSON Schema Studio, AI SaaS Pricing & LLM Margin Calculator, 2027 Taiwan ETF Dividend 2.11% NHI Calculator, 2027 Taiwan Income Tax Calculator, Agent SKILL.md & Cursor .mdc Studio, Log & Prompt Secret Redactor, Claude Code Hooks Studio, 2026–2027 US 1099 Tax Calculator, plus 11 Taiwan Workplace & Freelancer Tools." />
+  <title>LocalFirst Indie Studio — 30 Free Zero-Backend Dev &amp; Freelancer Tools + 11 MIT Starters</title>
+  <meta name="description" content="30 free, 100% client-side browser tools + 11 zero-dependency MIT Node.js starters with zero server uploads: AI Structured Outputs JSON Schema Studio, AI SaaS Pricing & LLM Margin Calculator, 2027 Taiwan ETF Dividend 2.11% NHI Calculator, 2027 Taiwan Income Tax Calculator, Agent SKILL.md & Cursor .mdc Studio, Log & Prompt Secret Redactor, Claude Code Hooks Studio, 2026–2027 US 1099 Tax Calculator, plus 11 Taiwan Workplace & Freelancer Tools." />
   <link rel="canonical" href="https://wei1212wei.github.io/" />
   <meta property="og:title" content="LocalFirst Indie Studio — 30 Free Zero-Backend Dev &amp; Freelancer Tools" />
-  <meta property="og:description" content="100% local in your browser, zero login, zero server uploads. Global developer & freelance utilities (EN) + Taiwan freelancer tools (繁體中文)." />
+  <meta property="og:description" content="100% local in your browser, zero login, zero server uploads. 30 client-side web tools + 11 zero-dep MIT repos (Glama MCP Directory TDQS A & M8ven verified)." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wei1212wei.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "LocalFirst Indie Studio — 30 Free Zero-Backend Dev & Freelancer Tools",
+    "url": "https://wei1212wei.github.io/",
+    "description": "30 open-source, 100% client-side browser utilities and 11 zero-dependency MIT Node.js starter repositories running locally with zero server uploads.",
+    "inLanguage": ["en", "zh-Hant-TW"],
+    "author": {
+      "@type": "Person",
+      "name": "Lin Wei",
+      "url": "https://github.com/wei1212wei",
+      "sameAs": [
+        "https://github.com/wei1212wei",
+        "https://medium.com/@wei1212wei",
+        "https://x.com/wei1212wei",
+        "https://weiwave3.gumroad.com/",
+        "https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter"
+      ]
+    }
+  }
+  </script>
   <style>
     :root { --bg:#0b1220; --surface:#111c30; --surface-2:#16243d; --ink:#f8fafc; --muted:#94a3b8; --teal:#2dd4bf; --amber:#fbbf24; --border:#233554; }
     * { box-sizing:border-box; }
@@ -27,7 +49,13 @@
     h1 { margin:0 0 6px; font-size:24px; line-height:1.3; }
     .sub { margin:0 auto 12px; color:#cbd5e1; font-size:14.5px; max-width:580px; }
     .trust-row { display:flex; justify-content:center; flex-wrap:wrap; gap:7px; }
-    .pill { font-size:12px; font-weight:600; padding:4px 10px; border-radius:999px; background:rgba(45,212,191,0.12); border:1px solid rgba(45,212,191,0.3); color:#99f6e4; }
+    .pill { font-size:12px; font-weight:600; padding:4px 10px; border-radius:999px; background:rgba(45,212,191,0.12); border:1px solid rgba(45,212,191,0.3); color:#99f6e4; text-decoration:none; display:inline-flex; align-items:center; gap:4px; }
+    a.pill:hover { background:rgba(45,212,191,0.24); border-color:var(--teal); color:#fff; }
+    .pill-gold { background:rgba(251,191,36,0.14); border-color:rgba(251,191,36,0.45); color:#fde68a; }
+    a.pill-gold:hover { background:rgba(251,191,36,0.26); border-color:var(--amber); color:#fff; }
+    .quick-bar { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; background:linear-gradient(90deg,rgba(15,118,110,0.28),rgba(251,191,36,0.16)); border:1px solid rgba(251,191,36,0.45); border-radius:12px; padding:10px 14px; margin:14px 0 16px; text-decoration:none; color:#fef3c7; font-size:13px; font-weight:700; transition:transform 0.15s ease,border-color 0.15s ease; }
+    .quick-bar:hover { transform:translateY(-1px); border-color:var(--amber); color:#fff; }
+    .quick-bar span.cta-mini { background:var(--amber); color:#0f172a; padding:4px 10px; border-radius:8px; font-size:12px; font-weight:800; white-space:nowrap; }
     .section-title { font-size:12.5px; font-weight:800; letter-spacing:0.06em; color:var(--teal); margin:22px 0 10px; text-transform:uppercase; }
     .featured { display:block; text-decoration:none; background:linear-gradient(135deg,#1e293b 0%,#134e4a 100%); border:2px solid var(--amber); border-radius:16px; padding:18px; color:#fff; margin-bottom:12px; transition:transform 0.15s ease; }
     .featured:hover { transform:translateY(-2px); }
@@ -67,8 +95,10 @@
         <p class="sub">30 open-source browser utilities and Chrome MV3 extensions that run 100% locally in your browser — zero sign-up, zero server uploads, zero subscriptions.</p>
         <div class="trust-row">
           <span class="pill">🔒 100% Client-Side (0 Uploads)</span>
-          <span class="pill">🆓 30 Free Web Tools + 2 CWS Extensions</span>
-          <span class="pill">⚡ MIT Open Source</span>
+          <span class="pill">🆓 30 Web Tools + 11 MIT Starters</span>
+          <a class="pill pill-gold" href="https://glama.ai/mcp/servers/wei1212wei/mcp-server-minimal-starter" target="_blank" rel="noopener">🏆 Glama MCP: TDQS A (3.7/5) ↗</a>
+          <a class="pill pill-gold" href="https://trym8ven.com/mcp/wei1212wei/mcp-server-minimal-starter" target="_blank" rel="noopener">🛡️ M8ven Trust Index Listed ↗</a>
+          <a class="pill" href="https://github.com/wei1212wei" target="_blank" rel="noopener">⚡ 41/41 MIT Open Source ↗</a>
         </div>
       </header>
 
@@ -284,12 +314,21 @@
         </a>
       </div>
 
-      <div class="section-title">🧩 Open-Source Starter Repos, Chrome Extensions &amp; Freebies</div>
+      <div class="section-title">🧩 11 Zero-Dependency MIT Starter Repos, Chrome Extensions &amp; Freebies</div>
       <div class="list">
+        <a class="item" href="https://github.com/wei1212wei/secret-redact-pipe" target="_blank" rel="noopener">
+          <div class="icon">🔐</div>
+          <div class="item-body">
+            <div class="item-title">secret-redact-pipe (MIT Zero-Dep Streaming CLI &amp; CI Secret Redactor) <span class="badge-new">NEW v1.0.0</span></div>
+            <div class="item-desc">Pipe logs, prompts &amp; CI output through pure Node 18+ to scrub API keys, JWTs, Bearer tokens &amp; DB URLs before they reach LLMs (0 deps)</div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
         <a class="item" href="https://github.com/wei1212wei/agent-config-doctor" target="_blank" rel="noopener">
           <div class="icon">🩺</div>
           <div class="item-body">
-            <div class="item-title">agent-config-doctor (MIT Zero-Dep All-in-One AI Config Auditor) <span class="badge-new">NEW</span></div>
+            <div class="item-title">agent-config-doctor (MIT Zero-Dep All-in-One AI Config Auditor) <span class="badge-free">v1.0.0</span></div>
             <div class="item-desc">1-command CI audit for .claude/settings.json, .mcp.json, AGENTS.md bloat, SKILL.md/.mdc &amp; .env/.gitignore hygiene (0 deps)</div>
           </div>
           <div class="arrow">→</div>
@@ -352,8 +391,8 @@
         <a class="item" href="https://github.com/wei1212wei/mcp-server-minimal-starter" target="_blank" rel="noopener">
           <div class="icon">🔌</div>
           <div class="item-body">
-            <div class="item-title">mcp-server-minimal-starter (MIT Zero-Dep Node MCP Repo) <span class="badge-free">v1.0.0</span></div>
-            <div class="item-desc">Working pure-Node JSON-RPC 2.0 stdio MCP server (0 npm deps) with end-to-end tests + Claude/Cursor configs</div>
+            <div class="item-title">mcp-server-minimal-starter (MIT Zero-Dep Node MCP Repo) <span class="badge-free">GLAMA TDQS A · M8VEN</span></div>
+            <div class="item-desc">Working pure-Node JSON-RPC 2.0 stdio MCP server (0 npm deps) listed on Glama MCP Directory (TDQS A 3.7/5) &amp; M8ven Trust Index</div>
           </div>
           <div class="arrow">→</div>
         </a>
@@ -422,9 +461,15 @@
         <div class="trust-row">
           <span class="pill">🔒 100% 本機計算 0 上傳</span>
           <span class="pill">🆓 30 款免費工具（繁中＋英文）</span>
-          <span class="pill">⚡ 開源透明・免裝 APP</span>
+          <a class="pill pill-gold" href="https://weiwave3.gumroad.com/" target="_blank" rel="noopener">🎁 6 套買斷實戰包 75 折 ↗</a>
+          <a class="pill" href="https://github.com/wei1212wei" target="_blank" rel="noopener">⚡ 41 個 MIT 開源專案 ↗</a>
         </div>
       </header>
+
+      <a class="quick-bar" href="https://weiwave3.gumroad.com/l/tw-freelance-kit/LAUNCH25" target="_blank" rel="noopener">
+        <span>💼 台灣接案／上班族專用 Word 合約＋公式 Excel 實戰包（結帳自動 75 折，NT$124 起・買斷免月費）</span>
+        <span class="cta-mini">立即看實戰包 →</span>
+      </a>
 
       <div class="section-title">🔥 台灣熱門免費工具（點開即用・免登入）</div>
       <div class="cat-bar" id="zhCatBar" role="tablist" aria-label="篩選台灣工具分類">
@@ -517,8 +562,8 @@
         <a class="item" data-cat="work" href="https://wei1212wei.github.io/tw-year-end-calc/">
           <div class="icon">🧧</div>
           <div class="item-body">
-            <div class="item-title">2027 台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機 <span class="badge-free">免費</span></div>
-            <div class="item-desc">算清楚 88,501 預扣稅、4 倍投保額健保差額、未休特休換現金與最晚提離職日</div>
+            <div class="item-title">2027 台灣年終獎金扣繳 5%・二代健保＋離職特休折現計算機 <span class="badge-new">115/116 新制</span></div>
+            <div class="item-desc">依財政部最新 NT$90,501 起扣標準算清 5% 預扣稅、4 倍投保額健保差額、未休特休換現金與最晚提離職日</div>
           </div>
           <div class="arrow">→</div>
         </a>
