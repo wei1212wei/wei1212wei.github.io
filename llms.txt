@@ -1,8 +1,12 @@
 # LocalFirst Indie Studio (wei1212wei)
 
-> 30 free, MIT-licensed, 100% client-side browser tools and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
+> 31 free, MIT-licensed, 100% client-side browser tools, 13 zero-dependency MIT starter repos, and 2 Chrome MV3 extensions for developers, global freelancers, and Taiwan freelancers. Zero backend, zero sign-up, zero user data uploaded.
 
 ## Global Developer & AI Coding Tools (Free, 100% Browser-Local)
+
+- [ai-readiness-audit-actor (MIT Zero-Dep Website llms.txt & AI-Crawler Auditor / Apify Actor)](https://github.com/wei1212wei/ai-readiness-audit-actor): Zero-dependency Node 18+ CLI & 1-click Apify Store Pay-Per-Event Actor scoring any public website 0-100 across /llms.txt, 6 AI crawlers in robots.txt, valid Schema.org JSON-LD, canonical/OG tags, and TTFB.
+- [archive-2026 (MIT Zero-Dep 2026 GitHub Builder Archive & Solana Memo v2 Time Capsule)](https://wei1212wei.github.io/archive-2026/): Pure-browser & Node 18+ deterministic SHA-256 GitHub archive fingerprinter, pure-JS Solana Base58/compact-u16/Ed25519 Legacy Memo v2 tx builder, and live Solana JSON-RPC proof verifier (source: https://github.com/wei1212wei/archive-2026).
+- [secret-redact-pipe (MIT Zero-Dep Streaming CLI & CI Secret Redactor)](https://github.com/wei1212wei/secret-redact-pipe): Zero-dependency streaming Node 18+ CLI and pre-commit/CI pipe scrubbing API keys, JWTs, Bearer headers, PEM keys, and database URLs before logs reach LLMs.
 
 - [agent-config-doctor (MIT Zero-Dep All-in-One AI Coding Config Auditor)](https://github.com/wei1212wei/agent-config-doctor): Single-command zero-dependency Node.js 18+ CLI & GitHub Action auditing .claude/settings.json, .mcp.json/.cursor/mcp.json, AGENTS.md/CLAUDE.md token bloat, SKILL.md/.mdc rules, and .env/.gitignore hygiene with Grade A-F Markdown PR reports.
 - [llm-rate-limit-guard (MIT Zero-Dep AI SaaS Cost & Whale Protection Middleware)](https://github.com/wei1212wei/llm-rate-limit-guard): Zero-dependency Node.js 18+ per-user monthly LLM dollar/call budget limiter, automatic 80% soft-threshold downgrade to mini/Flash models, sliding-window RPM burst limiter, and local JSON file persistence.
